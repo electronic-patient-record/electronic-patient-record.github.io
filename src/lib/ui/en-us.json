@@ -1,0 +1,59 @@
+{
+	"brand": "Electronic Patient Record",
+	"notice": "Pre-release software. Not for clinical use. Do not enter real patient data.",
+	"machineNotice": "",
+	"skip": "Skip to content",
+	"headerLabel": "Site header",
+	"footerLabel": "Site footer",
+	"statusLabel": "Status notice",
+	"mainNav": "Main",
+	"translations": "Translations",
+	"nav": {
+		"benefits": "Benefits",
+		"features": "Features",
+		"compare": "Compare",
+		"tutorial": "Tutorial",
+		"status": "Status",
+		"research": "Research",
+		"about": "About"
+	},
+	"cta": {
+		"start": "View tutorial",
+		"features": "View features",
+		"source": "View source code"
+	},
+	"pickers": {
+		"link": "Pages",
+		"search": "Search this site",
+		"searchInput": "Search terms",
+		"searchSubmit": "Search",
+		"theme": "Color theme",
+		"themeSystem": "Follow this device",
+		"locale": "Language",
+		"timeZone": "Time zone",
+		"textSize": "Text size",
+		"share": "Share",
+		"copy": "Copy link",
+		"copied": "Copied",
+		"email": "Email"
+	},
+	"footer": {
+		"source": "Source on GitHub",
+		"licence": "License",
+		"privacy": "Privacy",
+		"independent": "Independent project. Not affiliated with or endorsed by the NHS, any government or any EPR supplier. Not for clinical use."
+	},
+	"search": {
+		"empty": "Use the search button in the header.",
+		"needsJs": "Search needs JavaScript.",
+		"results": "{n} results for \"{q}\".",
+		"result1": "1 result for \"{q}\"."
+	},
+	"notFound": {
+		"title": "Page not found",
+		"home": "Go to the home page"
+	},
+	"error": {
+		"title": "Something went wrong"
+	}
+}

@@ -1,0 +1,59 @@
+{
+	"brand": "Hồ sơ bệnh nhân điện tử",
+	"notice": "Phần mềm trước khi phát hành. Không dùng cho lâm sàng. Không nhập dữ liệu bệnh nhân thật.",
+	"machineNotice": "Bản dịch này do máy viết và chưa được người nói tiếng Việt xem lại. Bản tiếng Anh là bản có giá trị.",
+	"skip": "Chuyển đến nội dung",
+	"headerLabel": "Đầu trang của trang web",
+	"footerLabel": "Chân trang của trang web",
+	"statusLabel": "Thông báo tình trạng",
+	"mainNav": "Điều hướng chính",
+	"translations": "Bản dịch",
+	"nav": {
+		"benefits": "Lợi ích",
+		"features": "Tính năng",
+		"compare": "So sánh",
+		"tutorial": "Hướng dẫn",
+		"status": "Tình trạng",
+		"research": "Nghiên cứu",
+		"about": "Giới thiệu"
+	},
+	"cta": {
+		"start": "Xem hướng dẫn",
+		"features": "Xem các tính năng",
+		"source": "Xem mã nguồn"
+	},
+	"pickers": {
+		"link": "Trang",
+		"search": "Tìm trên trang web này",
+		"searchInput": "Từ khóa tìm kiếm",
+		"searchSubmit": "Tìm",
+		"theme": "Giao diện màu",
+		"themeSystem": "Theo thiết bị này",
+		"locale": "Ngôn ngữ",
+		"timeZone": "Múi giờ",
+		"textSize": "Cỡ chữ",
+		"share": "Chia sẻ",
+		"copy": "Sao chép liên kết",
+		"copied": "Đã sao chép",
+		"email": "Email"
+	},
+	"footer": {
+		"source": "Mã nguồn trên GitHub",
+		"licence": "Giấy phép",
+		"privacy": "Quyền riêng tư",
+		"independent": "Dự án độc lập. Không liên kết với hoặc được NHS, bất kỳ chính phủ nào hay bất kỳ nhà cung cấp hồ sơ bệnh nhân điện tử nào chứng thực. Không dùng cho lâm sàng."
+	},
+	"search": {
+		"empty": "Hãy dùng nút tìm kiếm ở đầu trang.",
+		"needsJs": "Tìm kiếm cần JavaScript.",
+		"results": "{n} kết quả cho \"{q}\".",
+		"result1": "1 kết quả cho \"{q}\"."
+	},
+	"notFound": {
+		"title": "Không tìm thấy trang",
+		"home": "Về trang chủ"
+	},
+	"error": {
+		"title": "Đã xảy ra sự cố"
+	}
+}

@@ -1,0 +1,35 @@
+# Estado
+
+Estado da construção, estado da revisão e números do projeto.
+
+Um retrato de 5 de novembro de 2026. A versão atual é o [estado de implementação](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) gerado, e o [registro de alterações](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) informa o que cada alteração não fez ou não verificou.
+
+## Resumo
+
+O projeto é um esqueleto. Existe código para os itens em «Construído» na [página de funcionalidades](@/funcionalidades/). A maior parte do registro clínico ainda não foi construída.
+
+## Segurança e revisão
+
+- Ainda não há um responsável pela segurança clínica nomeado, então **nenhum perigo foi aceito ou encerrado**.
+- As tabelas de papéis e permissões são um primeiro rascunho e não tiveram revisão clínica.
+- Nenhum clínico, advogado ou encarregado de proteção de dados revisou as especificações.
+- As traduções são escritas por máquina até que um falante as revise.
+- O [registro de perigos](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/governance/clinical-safety/hazard-log.csv) é público.
+
+## Números
+
+Contados a partir da árvore de código-fonte. Os números de testes contam testes escritos, não testes aprovados em uma execução específica.
+
+| Fato | Valor |
+|---|---|
+| Versão do serviço | 0.1.0 |
+| Versão do módulo de correspondência | 0.7.0 |
+| Versão da interface do usuário | 0.1.0 |
+| Migrações do banco de dados | 26 |
+| Registros de rotas | 79 |
+| Testes do serviço | 631, mais 168 que precisam de um banco de dados |
+| Testes do módulo de correspondência | 110 |
+| Testes unitários da interface do usuário | 300 |
+| Testes de ponta a ponta da interface do usuário | 95 |
+| Tarefas concluídas | 69 |
+| Tarefas abertas | 328 |

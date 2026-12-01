@@ -1,0 +1,59 @@
+{
+	"brand": "Rekam Medis Elektronik",
+	"notice": "Perangkat lunak pra-rilis. Tidak untuk penggunaan klinis. Jangan memasukkan data pasien yang sebenarnya.",
+	"machineNotice": "Terjemahan ini ditulis oleh mesin dan belum ditinjau oleh penutur bahasa Indonesia. Versi bahasa Inggris yang berlaku.",
+	"skip": "Langsung ke konten",
+	"headerLabel": "Header situs",
+	"footerLabel": "Footer situs",
+	"statusLabel": "Pemberitahuan status",
+	"mainNav": "Navigasi utama",
+	"translations": "Terjemahan",
+	"nav": {
+		"benefits": "Manfaat",
+		"features": "Fitur",
+		"compare": "Bandingkan",
+		"tutorial": "Panduan",
+		"status": "Status",
+		"research": "Riset",
+		"about": "Tentang"
+	},
+	"cta": {
+		"start": "Lihat panduan",
+		"features": "Lihat fitur",
+		"source": "Lihat kode sumber"
+	},
+	"pickers": {
+		"link": "Halaman",
+		"search": "Cari di situs ini",
+		"searchInput": "Kata pencarian",
+		"searchSubmit": "Cari",
+		"theme": "Tema warna",
+		"themeSystem": "Ikuti perangkat ini",
+		"locale": "Bahasa",
+		"timeZone": "Zona waktu",
+		"textSize": "Ukuran teks",
+		"share": "Bagikan",
+		"copy": "Salin tautan",
+		"copied": "Tersalin",
+		"email": "Email"
+	},
+	"footer": {
+		"source": "Kode sumber di GitHub",
+		"licence": "Lisensi",
+		"privacy": "Privasi",
+		"independent": "Proyek independen. Tidak berafiliasi dengan atau didukung oleh NHS, pemerintah mana pun, atau pemasok rekam medis elektronik mana pun. Tidak untuk penggunaan klinis."
+	},
+	"search": {
+		"empty": "Gunakan tombol cari di header.",
+		"needsJs": "Pencarian memerlukan JavaScript.",
+		"results": "{n} hasil untuk \"{q}\".",
+		"result1": "1 hasil untuk \"{q}\"."
+	},
+	"notFound": {
+		"title": "Halaman tidak ditemukan",
+		"home": "Ke beranda"
+	},
+	"error": {
+		"title": "Terjadi kesalahan"
+	}
+}

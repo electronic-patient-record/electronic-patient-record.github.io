@@ -1,0 +1,59 @@
+{
+	"brand": "Elektronisk patientjournal",
+	"notice": "Programvara före lansering. Inte för klinisk användning. Ange inga verkliga patientuppgifter.",
+	"machineNotice": "Den här översättningen är skriven av en maskin och har ännu inte granskats av någon som talar svenska. Den engelska versionen gäller.",
+	"skip": "Hoppa till innehållet",
+	"headerLabel": "Webbplatsens sidhuvud",
+	"footerLabel": "Webbplatsens sidfot",
+	"statusLabel": "Statusmeddelande",
+	"mainNav": "Huvudnavigering",
+	"translations": "Översättningar",
+	"nav": {
+		"benefits": "Fördelar",
+		"features": "Funktioner",
+		"compare": "Jämför",
+		"tutorial": "Handledning",
+		"status": "Status",
+		"research": "Forskning",
+		"about": "Om"
+	},
+	"cta": {
+		"start": "Visa handledningen",
+		"features": "Visa funktionerna",
+		"source": "Visa källkoden"
+	},
+	"pickers": {
+		"link": "Sidor",
+		"search": "Sök på den här webbplatsen",
+		"searchInput": "Sökord",
+		"searchSubmit": "Sök",
+		"theme": "Färgtema",
+		"themeSystem": "Följ den här enheten",
+		"locale": "Språk",
+		"timeZone": "Tidszon",
+		"textSize": "Textstorlek",
+		"share": "Dela",
+		"copy": "Kopiera länk",
+		"copied": "Kopierad",
+		"email": "E-post"
+	},
+	"footer": {
+		"source": "Källkod på GitHub",
+		"licence": "Licens",
+		"privacy": "Integritet",
+		"independent": "Oberoende projekt. Det är inte anslutet till eller godkänt av NHS, någon regering eller någon leverantör av elektroniska patientjournaler. Inte för klinisk användning."
+	},
+	"search": {
+		"empty": "Använd sökknappen i sidhuvudet.",
+		"needsJs": "Sökningen kräver JavaScript.",
+		"results": "{n} resultat för \"{q}\".",
+		"result1": "1 resultat för \"{q}\"."
+	},
+	"notFound": {
+		"title": "Sidan hittades inte",
+		"home": "Gå till startsidan"
+	},
+	"error": {
+		"title": "Något gick fel"
+	}
+}

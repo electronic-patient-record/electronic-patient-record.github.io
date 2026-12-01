@@ -1,0 +1,59 @@
+{
+	"brand": "Cartella clinica elettronica",
+	"notice": "Software in fase di pre-rilascio. Non per uso clinico. Non inserire dati reali di pazienti.",
+	"machineNotice": "Questa traduzione è stata scritta da una macchina e non è stata ancora rivista da una persona di madrelingua italiana. Fa fede la versione inglese.",
+	"skip": "Vai al contenuto",
+	"headerLabel": "Intestazione del sito",
+	"footerLabel": "Piè di pagina del sito",
+	"statusLabel": "Avviso di stato",
+	"mainNav": "Navigazione principale",
+	"translations": "Traduzioni",
+	"nav": {
+		"benefits": "Vantaggi",
+		"features": "Funzionalità",
+		"compare": "Confronto",
+		"tutorial": "Guida",
+		"status": "Stato",
+		"research": "Ricerca",
+		"about": "Informazioni"
+	},
+	"cta": {
+		"start": "Vedi la guida",
+		"features": "Vedi le funzionalità",
+		"source": "Vedi il codice sorgente"
+	},
+	"pickers": {
+		"link": "Pagine",
+		"search": "Cerca in questo sito",
+		"searchInput": "Termini di ricerca",
+		"searchSubmit": "Cerca",
+		"theme": "Tema colore",
+		"themeSystem": "Segui questo dispositivo",
+		"locale": "Lingua",
+		"timeZone": "Fuso orario",
+		"textSize": "Dimensione del testo",
+		"share": "Condividi",
+		"copy": "Copia il link",
+		"copied": "Copiato",
+		"email": "Email"
+	},
+	"footer": {
+		"source": "Codice su GitHub",
+		"licence": "Licenza",
+		"privacy": "Privacy",
+		"independent": "Progetto indipendente. Non è affiliato né approvato dal NHS, da alcun governo o da alcun fornitore di cartelle cliniche elettroniche. Non per uso clinico."
+	},
+	"search": {
+		"empty": "Usa il pulsante di ricerca nell’intestazione.",
+		"needsJs": "La ricerca richiede JavaScript.",
+		"results": "{n} risultati per \"{q}\".",
+		"result1": "1 risultato per \"{q}\"."
+	},
+	"notFound": {
+		"title": "Pagina non trovata",
+		"home": "Vai alla pagina iniziale"
+	},
+	"error": {
+		"title": "Qualcosa è andato storto"
+	}
+}

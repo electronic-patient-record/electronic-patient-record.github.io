@@ -1,0 +1,59 @@
+{
+	"brand": "Dossier patient électronique",
+	"notice": "Logiciel en préversion. Ne pas utiliser en clinique. Ne saisissez aucune donnée réelle de patient.",
+	"machineNotice": "Cette traduction a été rédigée par une machine et n’a pas été relue par une personne qui parle français. La version anglaise fait foi.",
+	"skip": "Aller au contenu",
+	"headerLabel": "En-tête du site",
+	"footerLabel": "Pied de page du site",
+	"statusLabel": "Avis d’état",
+	"mainNav": "Navigation principale",
+	"translations": "Traductions",
+	"nav": {
+		"benefits": "Avantages",
+		"features": "Fonctionnalités",
+		"compare": "Comparer",
+		"tutorial": "Tutoriel",
+		"status": "État",
+		"research": "Recherche",
+		"about": "À propos"
+	},
+	"cta": {
+		"start": "Voir le tutoriel",
+		"features": "Voir les fonctionnalités",
+		"source": "Voir le code source"
+	},
+	"pickers": {
+		"link": "Pages",
+		"search": "Rechercher sur ce site",
+		"searchInput": "Termes de recherche",
+		"searchSubmit": "Rechercher",
+		"theme": "Thème de couleur",
+		"themeSystem": "Suivre cet appareil",
+		"locale": "Langue",
+		"timeZone": "Fuseau horaire",
+		"textSize": "Taille du texte",
+		"share": "Partager",
+		"copy": "Copier le lien",
+		"copied": "Copié",
+		"email": "Courriel"
+	},
+	"footer": {
+		"source": "Code source sur GitHub",
+		"licence": "Licence",
+		"privacy": "Confidentialité",
+		"independent": "Projet indépendant. Il n’est ni affilié au NHS, à un gouvernement ou à un éditeur de dossiers patient électroniques, ni approuvé par eux. Ne pas utiliser en clinique."
+	},
+	"search": {
+		"empty": "Utilisez le bouton de recherche de l’en-tête.",
+		"needsJs": "La recherche nécessite JavaScript.",
+		"results": "{n} résultats pour « {q} ».",
+		"result1": "1 résultat pour « {q} »."
+	},
+	"notFound": {
+		"title": "Page introuvable",
+		"home": "Aller à la page d’accueil"
+	},
+	"error": {
+		"title": "Un problème est survenu"
+	}
+}

@@ -5,13 +5,22 @@ Follows `rules/locales-for-global-sharing-with-svelte` in the sixarm ai-agents-t
 | Code | Language | Status |
 |---|---|---|
 | `en-001` | English (World), the source text, in British spelling | Source |
-| `cy-gb` | Welsh | **Machine-written, not reviewed by a speaker** |
-| `cy-001` | Welsh | Copy of `cy-gb` |
-| `zh-cn` | Mandarin, written in Simplified Chinese | **Machine-written, not reviewed by a speaker** |
-| `zh-001` | Mandarin, written in Simplified Chinese | Copy of `zh-cn` |
-| `ar-001` | Arabic, Modern Standard, right to left | **Machine-written, not reviewed by a speaker** |
-| `hi-in` | Hindi | **Machine-written, not reviewed by a speaker** |
-| `hi-001` | Hindi | Copy of `hi-in` |
+| `en-gb`, `en-us` | English (Great Britain, United States) | Copies of `en-001`; `en-us` in American spelling |
+| `cy-gb`, `cy-001`, `cy-ar` | Welsh | **Machine-written, not reviewed by a speaker** |
+| `zh-cn`, `zh-001`, `zh-tw` | Mandarin; Simplified Chinese, and Traditional for `zh-tw` | **Machine-written, not reviewed by a speaker** |
+| `ar-001`, `ar-eg`, `ar-dz` | Arabic, Modern Standard, right to left | **Machine-written, not reviewed by a speaker** |
+| `hi-in`, `hi-001`, `hi-np` | Hindi | **Machine-written, not reviewed by a speaker** |
+| `es-es`, `es-mx`, `es-001` | Spanish | **Machine-written, not reviewed by a speaker** |
+| `fr-fr`, `fr-ca`, `fr-001` | French | **Machine-written, not reviewed by a speaker** |
+| `de-de`, `de-at`, `de-001` | German | **Machine-written, not reviewed by a speaker** |
+| `pt-br`, `pt-pt`, `pt-001` | Portuguese | **Machine-written, not reviewed by a speaker** |
+| `ru-ru`, `ru-by`, `ru-001` | Russian | **Machine-written, not reviewed by a speaker** |
+| `bn-bd`, `bn-in`, `bn-001` | Bengali | **Machine-written, not reviewed by a speaker** |
+| `id-id`, `id-my`, `id-001` | Indonesian | **Machine-written, not reviewed by a speaker** |
+| `ja-jp`, `ja-001`; `ko-kr`, `ko-001`; `sw-tz`, `sw-001`; `sv-se`, `sv-001`; `nl-nl`, `nl-001`; `vi-vn`, `vi-001`; `it-it`, `it-001` | Japanese, Korean, Swahili, Swedish, Dutch, Vietnamese, Italian | **Machine-written, not reviewed by a speaker** |
+| `ur-001`, `da-001` | Urdu (right to left), Danish | **Machine-written, not reviewed by a speaker** |
+
+Each `-001` locale is a copy of its regional base (`es-001` of `es-es`, `pt-001` of `pt-br`, and so on). Variants such as `es-mx` and `pt-pt` copy the base with light edits.
 
 Each machine-written locale says so in its own language, in the banner on every page, and says the English is authoritative.
 Remove that only with a named speaker's review. Never claim a translation is reviewed.
@@ -40,15 +49,14 @@ set in `<html lang>` at prerender, so a page is right without JavaScript and for
 
 ## Adding or changing content
 
-Change the text in all of `en-001`, `cy-gb`, `zh-cn`, `ar-001` and `hi-in`, then copy `cy-gb` to `cy-001`, `zh-cn` to `zh-001` and `hi-in` to `hi-001`.
+Change the text in every language's regional base, then copy it to the `-001` locale.
 `scripts/check-site.mjs` fails on a copy that differs, a peer missing from a locale, or a bad peer id. Keep proper nouns
 unconverted.
 
 ## Right to left
 
-Arabic sets `dir="rtl"` from the locale, in the prerendered HTML and on a move between locales in the browser. Layout uses logical properties (`margin-inline`, `padding-inline`, `text-align: start`). Code blocks stay left to right.
+Arabic and Urdu set `dir="rtl"` from the locale, in the prerendered HTML and on a move between locales in the browser. Layout uses logical properties (`margin-inline`, `padding-inline`, `text-align: start`). Code blocks stay left to right.
 
 ## Not done
 
-The rule's further locales (`en-us`, `en-gb` and others) were not asked for and are not added.
 The documents the site links to in the source repository are English only.

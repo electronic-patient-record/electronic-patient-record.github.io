@@ -1,0 +1,59 @@
+{
+	"brand": "Elektronische Patientenakte",
+	"notice": "Software vor der Veröffentlichung. Nicht für den klinischen Einsatz. Geben Sie keine echten Patientendaten ein.",
+	"machineNotice": "Diese Übersetzung wurde maschinell erstellt und noch nicht von einer deutschsprachigen Person geprüft. Maßgeblich ist die englische Fassung.",
+	"skip": "Zum Inhalt springen",
+	"headerLabel": "Kopfbereich der Website",
+	"footerLabel": "Fußbereich der Website",
+	"statusLabel": "Statushinweis",
+	"mainNav": "Hauptnavigation",
+	"translations": "Übersetzungen",
+	"nav": {
+		"benefits": "Vorteile",
+		"features": "Funktionen",
+		"compare": "Vergleich",
+		"tutorial": "Anleitung",
+		"status": "Stand",
+		"research": "Recherche",
+		"about": "Über uns"
+	},
+	"cta": {
+		"start": "Anleitung ansehen",
+		"features": "Funktionen ansehen",
+		"source": "Quellcode ansehen"
+	},
+	"pickers": {
+		"link": "Seiten",
+		"search": "Diese Website durchsuchen",
+		"searchInput": "Suchbegriffe",
+		"searchSubmit": "Suchen",
+		"theme": "Farbschema",
+		"themeSystem": "Diesem Gerät folgen",
+		"locale": "Sprache",
+		"timeZone": "Zeitzone",
+		"textSize": "Textgröße",
+		"share": "Teilen",
+		"copy": "Link kopieren",
+		"copied": "Kopiert",
+		"email": "E-Mail"
+	},
+	"footer": {
+		"source": "Quellcode auf GitHub",
+		"licence": "Lizenz",
+		"privacy": "Datenschutz",
+		"independent": "Unabhängiges Projekt. Es steht in keiner Verbindung zum NHS, zu einer Regierung oder zu einem Anbieter elektronischer Patientenakten und wird von keinem von ihnen unterstützt. Nicht für den klinischen Einsatz."
+	},
+	"search": {
+		"empty": "Verwenden Sie die Suchschaltfläche im Kopfbereich.",
+		"needsJs": "Die Suche benötigt JavaScript.",
+		"results": "{n} Ergebnisse für „{q}“.",
+		"result1": "1 Ergebnis für „{q}“."
+	},
+	"notFound": {
+		"title": "Seite nicht gefunden",
+		"home": "Zur Startseite"
+	},
+	"error": {
+		"title": "Etwas ist schiefgegangen"
+	}
+}

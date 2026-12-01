@@ -1,0 +1,60 @@
+{
+	"brand": "Historia clínica electrónica",
+	"notice": "Software en fase previa a su publicación. No apto para uso clínico. No introduzca datos reales de pacientes.",
+	"machineNotice": "Esta traducción la ha escrito una máquina y aún no la ha revisado ninguna persona hablante. Prevalece la versión en inglés.",
+	"skip": "Saltar al contenido",
+	"headerLabel": "Encabezado del sitio",
+	"footerLabel": "Pie del sitio",
+	"statusLabel": "Aviso de estado",
+	"mainNav": "Navegación principal",
+	"translations": "Traducciones",
+	"nav": {
+		"benefits": "Beneficios",
+		"features": "Funciones",
+		"compare": "Comparar",
+		"tutorial": "Tutorial",
+		"status": "Estado",
+		"research": "Investigación",
+		"about": "Acerca de"
+	},
+	"cta": {
+		"start": "Ver el tutorial",
+		"features": "Ver las funciones",
+		"source": "Ver el código fuente"
+	},
+	"pickers": {
+		"link": "Páginas",
+		"search": "Buscar en este sitio",
+		"searchInput": "Términos de búsqueda",
+		"searchSubmit": "Buscar",
+		"theme": "Tema de color",
+		"themeSystem": "Seguir este dispositivo",
+		"locale": "Idioma",
+		"timeZone": "Zona horaria",
+		"textSize": "Tamaño del texto",
+		"share": "Compartir",
+		"copy": "Copiar enlace",
+		"copied": "Copiado",
+		"email": "Correo electrónico"
+	},
+	"footer": {
+		"source": "Código en GitHub",
+		"licence": "Licencia",
+		"privacy": "Privacidad",
+		"independent": "Proyecto independiente. No está afiliado ni respaldado por el NHS, ningún gobierno ni ningún proveedor de historias clínicas electrónicas. No apto para uso clínico."
+	},
+	"search": {
+		"empty": "Use el botón de búsqueda del encabezado.",
+		"needsJs": "La búsqueda necesita JavaScript.",
+		"searching": "Buscando…",
+		"results": "{n} resultados para \"{q}\".",
+		"result1": "1 resultado para \"{q}\"."
+	},
+	"notFound": {
+		"title": "Página no encontrada",
+		"home": "Ir a la página de inicio"
+	},
+	"error": {
+		"title": "Algo salió mal"
+	}
+}

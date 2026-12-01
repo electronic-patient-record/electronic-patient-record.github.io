@@ -1,0 +1,59 @@
+{
+	"brand": "Elektronisk patientjournal",
+	"notice": "Software før udgivelse. Ikke til klinisk brug. Indtast ikke rigtige patientdata.",
+	"machineNotice": "Denne oversættelse er skrevet af en maskine og er endnu ikke gennemgået af en dansktalende. Den engelske version er gældende.",
+	"skip": "Gå til indholdet",
+	"headerLabel": "Webstedets sidehoved",
+	"footerLabel": "Webstedets sidefod",
+	"statusLabel": "Statusmeddelelse",
+	"mainNav": "Hovednavigation",
+	"translations": "Oversættelser",
+	"nav": {
+		"benefits": "Fordele",
+		"features": "Funktioner",
+		"compare": "Sammenlign",
+		"tutorial": "Vejledning",
+		"status": "Status",
+		"research": "Forskning",
+		"about": "Om"
+	},
+	"cta": {
+		"start": "Se vejledningen",
+		"features": "Se funktionerne",
+		"source": "Se kildekoden"
+	},
+	"pickers": {
+		"link": "Sider",
+		"search": "Søg på dette websted",
+		"searchInput": "Søgeord",
+		"searchSubmit": "Søg",
+		"theme": "Farvetema",
+		"themeSystem": "Følg denne enhed",
+		"locale": "Sprog",
+		"timeZone": "Tidszone",
+		"textSize": "Tekststørrelse",
+		"share": "Del",
+		"copy": "Kopiér link",
+		"copied": "Kopieret",
+		"email": "E-mail"
+	},
+	"footer": {
+		"source": "Kildekode på GitHub",
+		"licence": "Licens",
+		"privacy": "Privatliv",
+		"independent": "Uafhængigt projekt. Det er ikke tilknyttet eller godkendt af NHS, nogen regering eller nogen leverandør af elektroniske patientjournaler. Ikke til klinisk brug."
+	},
+	"search": {
+		"empty": "Brug søgeknappen i sidehovedet.",
+		"needsJs": "Søgning kræver JavaScript.",
+		"results": "{n} resultater for \"{q}\".",
+		"result1": "1 resultat for \"{q}\"."
+	},
+	"notFound": {
+		"title": "Siden blev ikke fundet",
+		"home": "Gå til forsiden"
+	},
+	"error": {
+		"title": "Noget gik galt"
+	}
+}

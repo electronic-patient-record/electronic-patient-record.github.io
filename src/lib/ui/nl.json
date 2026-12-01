@@ -1,0 +1,59 @@
+{
+	"brand": "Elektronisch patiëntendossier",
+	"notice": "Software vóór de release. Niet voor klinisch gebruik. Voer geen echte patiëntgegevens in.",
+	"machineNotice": "Deze vertaling is door een machine geschreven en nog niet nagekeken door een Nederlandstalige. De Engelse versie is leidend.",
+	"skip": "Naar de inhoud",
+	"headerLabel": "Koptekst van de site",
+	"footerLabel": "Voettekst van de site",
+	"statusLabel": "Statusmelding",
+	"mainNav": "Hoofdnavigatie",
+	"translations": "Vertalingen",
+	"nav": {
+		"benefits": "Voordelen",
+		"features": "Functies",
+		"compare": "Vergelijken",
+		"tutorial": "Handleiding",
+		"status": "Status",
+		"research": "Onderzoek",
+		"about": "Over"
+	},
+	"cta": {
+		"start": "Handleiding bekijken",
+		"features": "Functies bekijken",
+		"source": "Broncode bekijken"
+	},
+	"pickers": {
+		"link": "Pagina’s",
+		"search": "Deze site doorzoeken",
+		"searchInput": "Zoektermen",
+		"searchSubmit": "Zoeken",
+		"theme": "Kleurthema",
+		"themeSystem": "Dit apparaat volgen",
+		"locale": "Taal",
+		"timeZone": "Tijdzone",
+		"textSize": "Tekstgrootte",
+		"share": "Delen",
+		"copy": "Link kopiëren",
+		"copied": "Gekopieerd",
+		"email": "E-mail"
+	},
+	"footer": {
+		"source": "Broncode op GitHub",
+		"licence": "Licentie",
+		"privacy": "Privacy",
+		"independent": "Onafhankelijk project. Het is niet verbonden aan of goedgekeurd door de NHS, een overheid of een leverancier van elektronische patiëntendossiers. Niet voor klinisch gebruik."
+	},
+	"search": {
+		"empty": "Gebruik de zoekknop in de koptekst.",
+		"needsJs": "Zoeken heeft JavaScript nodig.",
+		"results": "{n} resultaten voor \"{q}\".",
+		"result1": "1 resultaat voor \"{q}\"."
+	},
+	"notFound": {
+		"title": "Pagina niet gevonden",
+		"home": "Naar de startpagina"
+	},
+	"error": {
+		"title": "Er is iets misgegaan"
+	}
+}

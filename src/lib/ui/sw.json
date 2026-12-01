@@ -1,0 +1,59 @@
+{
+	"brand": "Rekodi ya Kielektroniki ya Mgonjwa",
+	"notice": "Programu kabla ya kutolewa. Si kwa matumizi ya kliniki. Usiweke data halisi za wagonjwa.",
+	"machineNotice": "Tafsiri hii imeandikwa na mashine na bado haijakaguliwa na mzungumzaji wa Kiswahili. Toleo la Kiingereza ndilo linalozingatiwa.",
+	"skip": "Ruka hadi maudhui",
+	"headerLabel": "Kichwa cha tovuti",
+	"footerLabel": "Kijachini cha tovuti",
+	"statusLabel": "Taarifa ya hali",
+	"mainNav": "Urambazaji mkuu",
+	"translations": "Tafsiri",
+	"nav": {
+		"benefits": "Faida",
+		"features": "Vipengele",
+		"compare": "Linganisha",
+		"tutorial": "Mwongozo",
+		"status": "Hali",
+		"research": "Utafiti",
+		"about": "Kuhusu"
+	},
+	"cta": {
+		"start": "Tazama mwongozo",
+		"features": "Tazama vipengele",
+		"source": "Tazama msimbo chanzo"
+	},
+	"pickers": {
+		"link": "Kurasa",
+		"search": "Tafuta kwenye tovuti hii",
+		"searchInput": "Maneno ya kutafuta",
+		"searchSubmit": "Tafuta",
+		"theme": "Mandhari ya rangi",
+		"themeSystem": "Fuata kifaa hiki",
+		"locale": "Lugha",
+		"timeZone": "Eneo la saa",
+		"textSize": "Ukubwa wa maandishi",
+		"share": "Shiriki",
+		"copy": "Nakili kiungo",
+		"copied": "Imenakiliwa",
+		"email": "Barua pepe"
+	},
+	"footer": {
+		"source": "Msimbo chanzo kwenye GitHub",
+		"licence": "Leseni",
+		"privacy": "Faragha",
+		"independent": "Mradi huru. Hauhusiani na NHS, serikali yoyote au msambazaji yeyote wa rekodi za kielektroniki za wagonjwa, wala haujaidhinishwa nao. Si kwa matumizi ya kliniki."
+	},
+	"search": {
+		"empty": "Tumia kitufe cha kutafuta kwenye kichwa.",
+		"needsJs": "Kutafuta kunahitaji JavaScript.",
+		"results": "Matokeo {n} ya \"{q}\".",
+		"result1": "Tokeo 1 la \"{q}\"."
+	},
+	"notFound": {
+		"title": "Ukurasa haujapatikana",
+		"home": "Nenda kwenye ukurasa wa mwanzo"
+	},
+	"error": {
+		"title": "Hitilafu imetokea"
+	}
+}

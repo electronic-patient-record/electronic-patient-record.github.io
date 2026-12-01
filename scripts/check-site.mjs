@@ -13,7 +13,14 @@ const files = walk('build');
 const pages = files.filter((f) => f.endsWith('.html'));
 const titles = new Map();
 
-const NOTICE = /not for clinical use|nid at ddefnydd clinigol|不得用于临床|ليس للاستخدام السريري|नैदानिक उपयोग के लिए नहीं/i;
+// A -001 locale is a copy of its regional base; a variant may share a page's title with its base.
+const BASES = { 'cy-001': 'cy-gb', 'zh-001': 'zh-cn', 'hi-001': 'hi-in', 'es-001': 'es-es', 'fr-001': 'fr-fr', 'ru-001': 'ru-ru', 'bn-001': 'bn-bd', 'id-001': 'id-id', 'ja-001': 'ja-jp', 'ko-001': 'ko-kr', 'sw-001': 'sw-tz', 'sv-001': 'sv-se', 'nl-001': 'nl-nl', 'vi-001': 'vi-vn', 'de-001': 'de-de', 'pt-001': 'pt-br', 'it-001': 'it-it' };
+const COPIES = BASES;
+const SAME_TEXT = new Set(['en-us', 'en-gb', 'zh-tw', 'hi-np', 'cy-ar', 'ar-dz', 'es-mx', 'fr-ca', 'ru-by', 'bn-in', 'id-my', 'de-at', 'pt-pt']);
+// The clinical-use sentence (the second sentence of `notice`) of every language that has a pack in src/lib/ui/.
+const escapeRe = (text) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const PACK_NOTICES = readdirSync('src/lib/ui').map((f) => JSON.parse(readFileSync(join('src/lib/ui', f), 'utf8')).notice.split(/[.。।۔]/)[1].trim());
+const NOTICE = new RegExp(['not for clinical use', 'nid at ddefnydd clinigol', '不得用于临床', 'ليس للاستخدام السريري', 'नैदानिक उपयोग के लिए नहीं', ...PACK_NOTICES.map(escapeRe)].join('|'), 'i');
 for (const page of pages) {
 	const html = readFileSync(page, 'utf8');
 	if (!NOTICE.test(html)) problems.push(`${page}: no clinical-use notice`);
@@ -21,13 +28,13 @@ for (const page of pages) {
 	const title = html.match(/<title>(.*?)<\/title>/)?.[1];
 	if (!title) problems.push(`${page}: no title`);
 	const locale = page.match(/locales\/([^/]+)/)?.[1];
-	const copy = locale === 'cy-001' || locale === 'zh-001' || locale === 'hi-001';
+	const copy = !!locale && (locale.endsWith('-001') || locale in COPIES || SAME_TEXT.has(locale));
 	if (title && !copy && !page.includes('compare/') && page !== 'build/index.html') {
 		if (titles.has(title) && !/en-001/.test(titles.get(title))) problems.push(`${page}: same title as ${titles.get(title)}`);
 		titles.set(title, page);
 	}
 	if (html.includes('%epr.lang%') || html.includes('%epr.dir%')) problems.push(`${page}: language placeholder left in`);
-	if (!html.includes(`dir="${page.includes('/ar-') ? 'rtl' : 'ltr'}"`)) problems.push(`${page}: wrong text direction`);
+	if (!html.includes(`dir="${/\/(ar|ur)-/.test(page) ? 'rtl' : 'ltr'}"`)) problems.push(`${page}: wrong text direction`);
 	if (locale && !html.match(new RegExp(`<html lang="${locale}"`, 'i'))) problems.push(`${page}: wrong html lang`);
 	for (const [, href] of html.matchAll(/href="(\/[^"#?]*)/g)) {
 		if (href.startsWith('//')) continue;
@@ -54,7 +61,8 @@ for (const code of readdirSync('locales')) {
 }
 const total = readdirSync('locales').length;
 for (const [id, count] of ids) if (count !== total) problems.push(`peer ${id.trim()}: in ${count} of ${total} locales`);
-for (const [a, b] of [['cy-gb', 'cy-001'], ['zh-cn', 'zh-001'], ['hi-in', 'hi-001']]) {
+for (const [b, a] of Object.entries(BASES)) {
+	if (!existsSync(join('locales', b))) continue;
 	for (const file of walk(join('locales', a)).filter((f) => f.endsWith('index.md'))) {
 		const other = file.replace(a, b);
 		if (!existsSync(other) || readFileSync(file, 'utf8') !== readFileSync(other, 'utf8')) problems.push(`${other}: differs from ${file}`);
@@ -73,7 +81,7 @@ for (const file of files) {
 
 // The clinical-use notice must reach the browser in every locale.
 const scripts = files.filter((f) => f.endsWith('.js')).map((f) => readFileSync(f, 'utf8')).join('\n');
-for (const notice of ['Nid at ddefnydd clinigol', '不得用于临床', 'ليس للاستخدام السريري', 'नैदानिक उपयोग के लिए नहीं']) {
+for (const notice of ['Nid at ddefnydd clinigol', '不得用于临床', 'ليس للاستخدام السريري', 'नैदानिक उपयोग के लिए नहीं', ...PACK_NOTICES]) {
 	if (!scripts.includes(notice)) problems.push(`the notice "${notice}" is not in the built scripts`);
 }
 

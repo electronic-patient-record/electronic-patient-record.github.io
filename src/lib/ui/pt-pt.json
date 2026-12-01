@@ -1,0 +1,59 @@
+{
+	"brand": "Registo Eletrónico do Paciente",
+	"notice": "Software em pré-lançamento. Não para uso clínico. Não insira dados reais de pacientes.",
+	"machineNotice": "Esta tradução foi escrita por uma máquina e ainda não foi revisada por uma pessoa falante de português. Vale a versão em inglês.",
+	"skip": "Ir para o conteúdo",
+	"headerLabel": "Cabeçalho do site",
+	"footerLabel": "Rodapé do site",
+	"statusLabel": "Aviso de estado",
+	"mainNav": "Navegação principal",
+	"translations": "Traduções",
+	"nav": {
+		"benefits": "Benefícios",
+		"features": "Funcionalidades",
+		"compare": "Comparar",
+		"tutorial": "Tutorial",
+		"status": "Estado",
+		"research": "Pesquisa",
+		"about": "Sobre"
+	},
+	"cta": {
+		"start": "Ver o tutorial",
+		"features": "Ver as funcionalidades",
+		"source": "Ver o código-fonte"
+	},
+	"pickers": {
+		"link": "Páginas",
+		"search": "Buscar neste site",
+		"searchInput": "Termos de busca",
+		"searchSubmit": "Buscar",
+		"theme": "Tema de cores",
+		"themeSystem": "Seguir este dispositivo",
+		"locale": "Idioma",
+		"timeZone": "Fuso horário",
+		"textSize": "Tamanho do texto",
+		"share": "Partilhar",
+		"copy": "Copiar ligação",
+		"copied": "Copiado",
+		"email": "E-mail"
+	},
+	"footer": {
+		"source": "Código no GitHub",
+		"licence": "Licença",
+		"privacy": "Privacidade",
+		"independent": "Projeto independente. Não é afiliado nem endossado pelo NHS, por nenhum governo ou por nenhum fornecedor de registos eletrónicos de pacientes. Não para uso clínico."
+	},
+	"search": {
+		"empty": "Use o botão de busca no cabeçalho.",
+		"needsJs": "A busca precisa de JavaScript.",
+		"results": "{n} resultados para \"{q}\".",
+		"result1": "1 resultado para \"{q}\"."
+	},
+	"notFound": {
+		"title": "Página não encontrada",
+		"home": "Ir para a página inicial"
+	},
+	"error": {
+		"title": "Algo deu errado"
+	}
+}

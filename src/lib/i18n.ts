@@ -251,10 +251,37 @@ const hi: Ui = {
 	error: { title: 'कुछ गलत हो गया' }
 };
 
+// Other languages are data: src/lib/ui/<language>.json, or <locale>.json where a locale differs (zh-tw).
+type Pack = Omit<Ui, 'search'> & { search: { empty: string; needsJs: string; results: string; result1?: string } };
+const packs = import.meta.glob('./ui/*.json', { eager: true, import: 'default' }) as Record<string, Pack>;
+const cache = new Map<string, Ui>();
+
+function fromPack(key: string): Ui | undefined {
+	const raw = packs[`./ui/${key}.json`];
+	if (!raw) return undefined;
+	let made = cache.get(key);
+	if (!made) {
+		const { empty, needsJs, results, result1 } = raw.search;
+		made = {
+			...raw,
+			search: {
+				empty,
+				needsJs,
+				results: (n: number, q: string) =>
+					((n === 1 && result1 ? result1 : results) as string).replace('{n}', String(n)).replace('{q}', q)
+			}
+		};
+		cache.set(key, made);
+	}
+	return made;
+}
+
 export function ui(locale: string): Ui {
+	const exact = fromPack(locale);
+	if (exact) return exact;
 	if (locale.startsWith('cy')) return cy;
 	if (locale.startsWith('zh')) return zh;
 	if (locale.startsWith('ar')) return ar;
 	if (locale.startsWith('hi')) return hi;
-	return en;
+	return fromPack(locale.split('-')[0]) ?? en;
 }

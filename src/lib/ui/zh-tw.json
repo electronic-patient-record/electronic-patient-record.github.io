@@ -1,0 +1,58 @@
+{
+	"brand": "電子病歷",
+	"notice": "預先發行軟體。不得用於臨床。請勿輸入真實病人資料。",
+	"machineNotice": "本譯文由機器撰寫，尚未經中文使用者審校。以英文版為準。",
+	"skip": "跳到內文",
+	"headerLabel": "網站頁首",
+	"footerLabel": "網站頁尾",
+	"statusLabel": "狀態通知",
+	"mainNav": "主導覽",
+	"translations": "翻譯",
+	"nav": {
+		"benefits": "優勢",
+		"features": "功能",
+		"compare": "比較",
+		"tutorial": "教學",
+		"status": "狀態",
+		"research": "研究",
+		"about": "關於"
+	},
+	"cta": {
+		"start": "查看教學",
+		"features": "查看功能",
+		"source": "查看原始碼"
+	},
+	"pickers": {
+		"link": "頁面",
+		"search": "搜尋本站",
+		"searchInput": "搜尋詞",
+		"searchSubmit": "搜尋",
+		"theme": "顏色主題",
+		"themeSystem": "跟隨此設備",
+		"locale": "語言",
+		"timeZone": "時區",
+		"textSize": "文字大小",
+		"share": "分享",
+		"copy": "複制連結",
+		"copied": "已複制",
+		"email": "電子郵件"
+	},
+	"footer": {
+		"source": "GitHub 上的原始碼",
+		"licence": "授權條款",
+		"privacy": "隱私",
+		"independent": "獨立專案。與 NHS、任何政府或任何電子病歷供應商均無關聯，也未獲其認可。不得用於臨床。"
+	},
+	"search": {
+		"empty": "請使用頁首中的搜尋按鈕。",
+		"needsJs": "搜尋需要 JavaScript。",
+		"results": "「{q}」的結果：{n} 項。"
+	},
+	"notFound": {
+		"title": "找不到頁面",
+		"home": "前往首頁"
+	},
+	"error": {
+		"title": "出錯了"
+	}
+}

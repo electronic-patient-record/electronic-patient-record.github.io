@@ -1,0 +1,59 @@
+{
+	"brand": "전자 환자 기록",
+	"notice": "출시 전 소프트웨어입니다. 임상 용도로 사용할 수 없습니다. 실제 환자 데이터를 입력하지 마세요.",
+	"machineNotice": "이 번역은 기계가 작성했으며 한국어 사용자의 검토를 아직 받지 않았습니다. 영어판이 우선합니다.",
+	"skip": "본문으로 건너뛰기",
+	"headerLabel": "사이트 머리글",
+	"footerLabel": "사이트 바닥글",
+	"statusLabel": "현황 알림",
+	"mainNav": "주 탐색",
+	"translations": "번역",
+	"nav": {
+		"benefits": "장점",
+		"features": "기능",
+		"compare": "비교",
+		"tutorial": "튜토리얼",
+		"status": "현황",
+		"research": "연구",
+		"about": "소개"
+	},
+	"cta": {
+		"start": "튜토리얼 보기",
+		"features": "기능 보기",
+		"source": "소스 코드 보기"
+	},
+	"pickers": {
+		"link": "페이지",
+		"search": "이 사이트 검색",
+		"searchInput": "검색어",
+		"searchSubmit": "검색",
+		"theme": "색상 테마",
+		"themeSystem": "이 기기를 따름",
+		"locale": "언어",
+		"timeZone": "시간대",
+		"textSize": "글자 크기",
+		"share": "공유",
+		"copy": "링크 복사",
+		"copied": "복사됨",
+		"email": "이메일"
+	},
+	"footer": {
+		"source": "GitHub의 소스 코드",
+		"licence": "라이선스",
+		"privacy": "개인정보",
+		"independent": "독립 프로젝트입니다. NHS, 어떤 정부, 어떤 전자 환자 기록 공급업체와도 제휴하거나 승인을 받지 않았습니다. 임상 용도로 사용할 수 없습니다."
+	},
+	"search": {
+		"empty": "머리글의 검색 버튼을 사용하세요.",
+		"needsJs": "검색에는 JavaScript가 필요합니다.",
+		"results": "\"{q}\" 검색 결과 {n}건.",
+		"result1": "\"{q}\" 검색 결과 1건."
+	},
+	"notFound": {
+		"title": "페이지를 찾을 수 없습니다",
+		"home": "홈페이지로 이동"
+	},
+	"error": {
+		"title": "문제가 발생했습니다"
+	}
+}

@@ -1,0 +1,59 @@
+{
+	"brand": "電子カルテ",
+	"notice": "プレリリース版ソフトウェアです。臨床では使用できません。実在の患者データは入力しないでください。",
+	"machineNotice": "この翻訳は機械が作成したもので、日本語話者による確認はまだ行われていません。英語版が優先されます。",
+	"skip": "本文へスキップ",
+	"headerLabel": "サイトのヘッダー",
+	"footerLabel": "サイトのフッター",
+	"statusLabel": "状況のお知らせ",
+	"mainNav": "メインナビゲーション",
+	"translations": "翻訳",
+	"nav": {
+		"benefits": "利点",
+		"features": "機能",
+		"compare": "比較",
+		"tutorial": "チュートリアル",
+		"status": "状況",
+		"research": "調査",
+		"about": "概要"
+	},
+	"cta": {
+		"start": "チュートリアルを見る",
+		"features": "機能を見る",
+		"source": "ソースコードを見る"
+	},
+	"pickers": {
+		"link": "ページ",
+		"search": "このサイトを検索",
+		"searchInput": "検索語",
+		"searchSubmit": "検索",
+		"theme": "カラーテーマ",
+		"themeSystem": "この端末に合わせる",
+		"locale": "言語",
+		"timeZone": "タイムゾーン",
+		"textSize": "文字サイズ",
+		"share": "共有",
+		"copy": "リンクをコピー",
+		"copied": "コピーしました",
+		"email": "メール"
+	},
+	"footer": {
+		"source": "GitHub のソースコード",
+		"licence": "ライセンス",
+		"privacy": "プライバシー",
+		"independent": "独立したプロジェクトです。NHS、いかなる政府、いかなる電子カルテ供給事業者とも提携しておらず、これらの承認も受けていません。臨床では使用できません。"
+	},
+	"search": {
+		"empty": "ヘッダーの検索ボタンを使ってください。",
+		"needsJs": "検索には JavaScript が必要です。",
+		"results": "「{q}」の検索結果: {n} 件。",
+		"result1": "「{q}」の検索結果: 1 件。"
+	},
+	"notFound": {
+		"title": "ページが見つかりません",
+		"home": "ホームページへ"
+	},
+	"error": {
+		"title": "問題が発生しました"
+	}
+}

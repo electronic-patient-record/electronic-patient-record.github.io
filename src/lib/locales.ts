@@ -1,32 +1,146 @@
 // The locales. Rule: rules/locales-for-global-sharing-with-svelte in sixarm/ai-agents-tips.
-// `cy-001` is a copy of `cy-gb`, `zh-001` of `zh-cn` and `hi-001` of `hi-in`; scripts/check-site.mjs fails if they differ.
+// Each *-001 locale is a copy of its regional base (cy-gb, zh-cn, hi-in, es-es, fr-fr, ru-ru, bn-bd, id-id, ja-jp, ko-kr, sw-tz,
+// sv-se, nl-nl, vi-vn, de-de, pt-br, it-it); scripts/check-site.mjs fails if they differ. ar-001, en-001, da-001 and ur-001 are written directly.
 export const DEFAULT_LOCALE = 'en-001';
-export const LOCALES = ['en-001', 'cy-gb', 'cy-001', 'zh-cn', 'zh-001', 'ar-001', 'hi-in', 'hi-001'];
+export const LOCALES = [
+	'en-us',
+	'en-001',
+	'en-gb',
+	'zh-cn',
+	'zh-001',
+	'zh-tw',
+	'hi-in',
+	'hi-001',
+	'hi-np',
+	'cy-gb',
+	'cy-001',
+	'cy-ar',
+	'ar-eg',
+	'ar-001',
+	'ar-dz',
+	'es-mx',
+	'es-001',
+	'es-es',
+	'fr-fr',
+	'fr-001',
+	'fr-ca',
+	'ru-ru',
+	'ru-001',
+	'ru-by',
+	'bn-bd',
+	'bn-001',
+	'bn-in',
+	'id-id',
+	'id-001',
+	'id-my',
+	'ja-jp',
+	'ja-001',
+	'ko-kr',
+	'ko-001',
+	'sw-tz',
+	'sw-001',
+	'sv-se',
+	'sv-001',
+	'nl-nl',
+	'nl-001',
+	'vi-vn',
+	'vi-001',
+	'de-de',
+	'de-001',
+	'de-at',
+	'pt-br',
+	'pt-001',
+	'pt-pt',
+	'ur-001',
+	'da-001',
+	'it-it',
+	'it-001'
+];
 
-/** Each label is in its own language. Mandarin's written form here is Simplified Chinese. */
+/** Each label is in its own language. Mandarin's written form here is Simplified Chinese; zh-tw is Traditional. */
 export const LOCALE_LABELS: Record<string, string> = {
+	'en-us': 'English (United States)',
 	'en-001': 'English (World)',
-	'cy-gb': 'Cymraeg (Prydain Fawr)',
-	'cy-001': 'Cymraeg (Byd)',
+	'en-gb': 'English (Great Britain)',
 	'zh-cn': '普通话（中国）',
 	'zh-001': '普通话（世界）',
-	'ar-001': 'العربية (العالم)',
+	'zh-tw': '國語（台灣）',
 	'hi-in': 'हिन्दी (भारत)',
-	'hi-001': 'हिन्दी (विश्व)'
+	'hi-001': 'हिन्दी (विश्व)',
+	'hi-np': 'हिन्दी (नेपाल)',
+	'cy-gb': 'Cymraeg (Prydain Fawr)',
+	'cy-001': 'Cymraeg (Byd)',
+	'cy-ar': 'Cymraeg (Ariannin)',
+	'ar-eg': 'العربية (مصر)',
+	'ar-001': 'العربية (العالم)',
+	'ar-dz': 'العربية (الجزائر)',
+	'es-mx': 'Español (México)',
+	'es-001': 'Español (Mundo)',
+	'es-es': 'Español (España)',
+	'fr-fr': 'Français (France)',
+	'fr-001': 'Français (Monde)',
+	'fr-ca': 'Français (Canada)',
+	'ru-ru': 'Русский (Россия)',
+	'ru-001': 'Русский (Мир)',
+	'ru-by': 'Русский (Беларусь)',
+	'bn-bd': 'বাংলা (বাংলাদেশ)',
+	'bn-001': 'বাংলা (বিশ্ব)',
+	'bn-in': 'বাংলা (ভারত)',
+	'id-id': 'Indonesia (Indonesia)',
+	'id-001': 'Indonesia (Dunia)',
+	'id-my': 'Indonesia (Malaysia)',
+	'ja-jp': '日本語（日本）',
+	'ja-001': '日本語（世界）',
+	'ko-kr': '한국어(대한민국)',
+	'ko-001': '한국어(세계)',
+	'sw-tz': 'Kiswahili (Tanzania)',
+	'sw-001': 'Kiswahili (Dunia)',
+	'sv-se': 'Svenska (Sverige)',
+	'sv-001': 'Svenska (Världen)',
+	'nl-nl': 'Nederlands (Nederland)',
+	'nl-001': 'Nederlands (Wereld)',
+	'vi-vn': 'Tiếng Việt (Việt Nam)',
+	'vi-001': 'Tiếng Việt (Thế giới)',
+	'de-de': 'Deutsch (Deutschland)',
+	'de-001': 'Deutsch (Welt)',
+	'de-at': 'Deutsch (Österreich)',
+	'pt-br': 'Português (Brasil)',
+	'pt-001': 'Português (Mundo)',
+	'pt-pt': 'Português (Portugal)',
+	'ur-001': 'اردو (دنیا)',
+	'da-001': 'Dansk (Verden)',
+	'it-it': 'Italiano (Italia)',
+	'it-001': 'Italiano (Mondo)'
 };
 
-/** The hero's "Translations:" list: the *-001 locales by endonym. */
+/** The hero's "Language:" list: the *-001 locales by endonym. */
 export const TRANSLATIONS = [
 	{ code: 'ar-001', name: 'العربية' },
+	{ code: 'bn-001', name: 'বাংলা' },
 	{ code: 'cy-001', name: 'Cymraeg' },
+	{ code: 'da-001', name: 'Dansk' },
+	{ code: 'de-001', name: 'Deutsch' },
 	{ code: 'en-001', name: 'English' },
+	{ code: 'es-001', name: 'Español' },
+	{ code: 'fr-001', name: 'Français' },
 	{ code: 'hi-001', name: 'हिन्दी' },
+	{ code: 'id-001', name: 'Bahasa Indonesia' },
+	{ code: 'it-001', name: 'Italiano' },
+	{ code: 'ja-001', name: '日本語' },
+	{ code: 'ko-001', name: '한국어' },
+	{ code: 'nl-001', name: 'Nederlands' },
+	{ code: 'pt-001', name: 'Português' },
+	{ code: 'ru-001', name: 'Русский' },
+	{ code: 'sv-001', name: 'Svenska' },
+	{ code: 'sw-001', name: 'Kiswahili' },
+	{ code: 'ur-001', name: 'اردو' },
+	{ code: 'vi-001', name: 'Tiếng Việt' },
 	{ code: 'zh-001', name: '普通话' }
 ];
 
-/** Arabic reads right to left. The direction comes from the locale, as the language does. */
+/** Arabic and Urdu read right to left. The direction comes from the locale, as the language does. */
 export function htmlDir(locale: string): 'rtl' | 'ltr' {
-	return locale.split('-')[0] === 'ar' ? 'rtl' : 'ltr';
+	return ['ar', 'ur'].includes(locale.split('-')[0]) ? 'rtl' : 'ltr';
 }
 
 /** The language tag for `<html lang>`. */

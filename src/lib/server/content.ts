@@ -59,7 +59,7 @@ function load(): Page[] {
 		const dir = join(ROOT, locale);
 		pages.push(read(locale, dir, '', 'home'));
 		const topics = join(dir, 'topics');
-		for (const slug of readdirSync(topics)) {
+		for (const slug of readdirSync(topics, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name)) {
 			const topic = join(topics, slug);
 			if (!existsSync(join(topic, '.topic'))) throw new Error(`${topic}: no .topic file`);
 			pages.push(read(locale, topic, slug, readFileSync(join(topic, '.topic'), 'utf8').trim()));

@@ -48,13 +48,13 @@ for (const page of pages) {
 const hex = /^[0-9a-f]{32}\n$/;
 const ids = new Map();
 for (const code of readdirSync('locales')) {
-	const dirs = walk(join('locales', code)).filter((f) => f.endsWith('index.md')).map(dirname);
+	const dirs = [join('locales', code, 'topics'), ...walk(join('locales', code)).filter((f) => f.endsWith('index.md')).map(dirname)];
 	for (const dir of dirs) {
 		const id = join(dir, '.locale-peer-id');
 		if (!existsSync(id)) { problems.push(`${dir}: no .locale-peer-id`); continue; }
 		const value = readFileSync(id, 'utf8');
 		if (!hex.test(value)) problems.push(`${id}: not 32 lowercase hex and a newline`);
-		if (!lstatSync(join(dir, 'README.md')).isSymbolicLink()) problems.push(`${dir}: README.md is not a symlink`);
+		if (existsSync(join(dir, 'README.md')) && !lstatSync(join(dir, 'README.md')).isSymbolicLink()) problems.push(`${dir}: README.md is not a symlink`);
 		ids.set(value, (ids.get(value) ?? 0) + 1);
 	}
 	if (!existsSync(join('build/locales', code, 'sitemap.xml'))) problems.push(`${code}: no sitemap.xml`);

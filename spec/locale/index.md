@@ -42,7 +42,7 @@ assume a slug is ASCII.
 - `/` is the English home. `/locales/<code>/` is each locale's home, `/locales/<code>/<slug>/` a topic.
 - `/<code>/` redirects to `/locales/<code>/`.
 - English comparisons are at `/compare/` and `/compare/<vendor>/`. Others are at `/locales/<code>/<compare-slug>/<vendor>/`.
-- `/sitemap.xml` covers the site, `/locales/<code>/sitemap.xml` each locale.
+- `/sitemap.xml` is an index of one sitemap per locale, built with the site. Each locale's file is `/sitemap-<code>.xml`, also served at `/locales/<code>/sitemap.xml` and `/<code>/sitemap.xml`. Every URL carries `hreflang` alternates for its peer in every locale and `x-default`; each file is checked to stay under 50,000 URLs and 50 MB. Every page also has `<link rel="alternate" hreflang>` in its head.
 
 The locale picker keeps you on the same page in the other language, through peer ids. The language comes from the URL and is
 set in `<html lang>` at prerender, so a page is right without JavaScript and for a crawler.

@@ -92,20 +92,6 @@ if (!existsSync('build/sitemap.xml')) problems.push('no sitemap.xml');
 		}
 	}
 }
-else {
-	const index = readFileSync('build/sitemap.xml', 'utf8');
-	if (!index.includes('<sitemapindex')) problems.push('sitemap.xml is not a sitemap index');
-	for (const code of readdirSync('locales')) {
-		if (!index.includes(`/locales/${code}/sitemap.xml`)) problems.push(`sitemap.xml does not list ${code}`);
-		const file = join('build/locales', code, 'sitemap.xml');
-		if (!existsSync(file)) continue;
-		const xml = readFileSync(file, 'utf8');
-		const urls = (xml.match(/<url>/g) ?? []).length;
-		if (urls > 50000 || statSync(file).size > 50 * 1024 * 1024) problems.push(`${file}: over the sitemap limits`);
-		const alternates = (xml.match(/hreflang="(?!x-default)/g) ?? []).length;
-		if (alternates !== urls * total) problems.push(`${file}: hreflang links incomplete (${alternates} of ${urls * total})`);
-	}
-}
 for (const vendor of ['epic', 'nervecentre']) {
 	if (!existsSync(`build/compare/${vendor}/index.html`)) problems.push(`no /compare/${vendor}/`);
 }

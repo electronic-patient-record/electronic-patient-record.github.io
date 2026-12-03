@@ -6,7 +6,7 @@
 	import PickerBar from '@lilydesignsystem/svelte-picker-bar';
 	import { ui } from '#lib/i18n.ts';
 	import { htmlDir, htmlLang, LOCALE_LABELS, LOCALES } from '#lib/locales.ts';
-	import { REPO } from '#lib/site.ts';
+	import { REPO, SITE_URL } from '#lib/site.ts';
 	import { themes } from '#lib/themes.ts';
 
 	let { children, data } = $props();
@@ -76,6 +76,12 @@
 		goto(data.peers[code] ?? `/locales/${code}/`);
 	}
 </script>
+
+<svelte:head>
+	{#each Object.entries(data.peers) as [code, href] (code)}
+		<link rel="alternate" hreflang={code} href={SITE_URL + encodeURI(href as string)} />
+	{/each}
+</svelte:head>
 
 <SkipLink href="#content" label={t.skip} />
 

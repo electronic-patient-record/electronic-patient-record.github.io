@@ -4,3 +4,4 @@ node_modules/
 /static/themes
 .DS_Store
 vite.config.ts.timestamp-*
+.vibe/

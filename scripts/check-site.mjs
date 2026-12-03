@@ -69,6 +69,43 @@ for (const [b, a] of Object.entries(BASES)) {
 	}
 }
 if (!existsSync('build/sitemap.xml')) problems.push('no sitemap.xml');
+// Sitemaps: the top-level file indexes one file per locale, named for the locale, within Google's limits.
+{
+	const index = existsSync('build/sitemap.xml') ? readFileSync('build/sitemap.xml', 'utf8') : '';
+	if (!index.includes('<sitemapindex')) problems.push('sitemap.xml is not a sitemap index');
+	const codes = readdirSync('locales');
+	for (const code of codes) {
+		const name = `sitemap-${code}.xml`;
+		if (!index.includes(`/${name}</loc>`)) problems.push(`sitemap.xml does not list ${name}`);
+		for (const file of [`build/${name}`, `build/locales/${code}/sitemap.xml`, `build/${code}/sitemap.xml`]) {
+			if (!existsSync(file)) { problems.push(`${file}: missing`); continue; }
+			const body = readFileSync(file, 'utf8');
+			if (Buffer.byteLength(body) > 50 * 1024 * 1024) problems.push(`${file}: over 50 MB`);
+			const count = (body.match(/<url>/g) ?? []).length;
+			if (count > 50000) problems.push(`${file}: over 50,000 URLs`);
+			// hreflang stays complete: every URL names itself and its peer in every locale, plus x-default.
+			const expected = codes.length + 1;
+			for (const block of body.split('<url>').slice(1)) {
+				const n = (block.match(/hreflang=/g) ?? []).length;
+				if (n !== expected) { problems.push(`${file}: a URL has ${n} hreflang links, not ${expected}: ${block.match(/<loc>(.*?)<\/loc>/)?.[1]}`); break; }
+			}
+		}
+	}
+}
+else {
+	const index = readFileSync('build/sitemap.xml', 'utf8');
+	if (!index.includes('<sitemapindex')) problems.push('sitemap.xml is not a sitemap index');
+	for (const code of readdirSync('locales')) {
+		if (!index.includes(`/locales/${code}/sitemap.xml`)) problems.push(`sitemap.xml does not list ${code}`);
+		const file = join('build/locales', code, 'sitemap.xml');
+		if (!existsSync(file)) continue;
+		const xml = readFileSync(file, 'utf8');
+		const urls = (xml.match(/<url>/g) ?? []).length;
+		if (urls > 50000 || statSync(file).size > 50 * 1024 * 1024) problems.push(`${file}: over the sitemap limits`);
+		const alternates = (xml.match(/hreflang="(?!x-default)/g) ?? []).length;
+		if (alternates !== urls * total) problems.push(`${file}: hreflang links incomplete (${alternates} of ${urls * total})`);
+	}
+}
 for (const vendor of ['epic', 'nervecentre']) {
 	if (!existsSync(`build/compare/${vendor}/index.html`)) problems.push(`no /compare/${vendor}/`);
 }

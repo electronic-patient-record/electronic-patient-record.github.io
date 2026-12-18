@@ -18,7 +18,7 @@ Rules:
   is not built. No compliance claim of any kind.
 - **Link out, do not duplicate.** The source repository is the truth; this site points at it.
 - **Facts are a dated snapshot.** The status pages in `locales/` are copied from `spec/14-implementation-status.md`, with the date.
-- **No government or NHS theme or branding.** The project is independent and must not look endorsed. The check fails if one ships. `PickerBar`'s default theme list is filtered for this.
+- **No government or NHS theme or branding, with two exceptions.** The project is independent and must not look endorsed. The maintainer asked for *NHS Wales DHCW Light* and *NHS Wales DHCW Dark* in the theme picker (2026-12-18); neither is ever the default. `src/lib/theme-policy.js` holds the rule; the check fails if any other ships or either of these does not.
 - **Full PickerBar.** The header uses `@lilydesignsystem/svelte-picker-bar` with every picker. Each needs something real behind it: search lands on `/search/`.
 - **Tone: a neutral business analyst.** Plain, descriptive headings and sentences in every language. No slogans, no wordplay, no contrast formulas such as "X, not Y" in headings, no addressing the reader as a friend, no imperative advice on vendor pages.
 - **Promote honestly.** Benefits are goals, written as "designed to". Nothing says the software is safe, proven or better. Features separate built from designed.

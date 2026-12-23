@@ -1,6 +1,7 @@
 // Checks on the built site. Run after `vite build` (see `pnpm test`).
 import { existsSync, lstatSync, readdirSync, readFileSync, statSync } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { basename, dirname, join } from 'node:path';
+import { EXCEPTIONS, offered } from '../src/lib/theme-policy.js';
 
 const walk = (dir) =>
 	readdirSync(dir).flatMap((name) => {
@@ -97,9 +98,12 @@ for (const vendor of ['epic', 'nervecentre']) {
 }
 
 for (const file of files) {
-	if (/national-health-service|government-digital-service|united-states-web-design/.test(file)) {
-		problems.push(`${file}: a government or NHS theme must not ship`);
+	if (/[\\/]themes[\\/]/.test(file) && !offered(basename(file, '.css'))) {
+		problems.push(`${file}: a government or health service theme must not ship (src/lib/theme-policy.js)`);
 	}
+}
+for (const slug of ['light', 'dark', ...EXCEPTIONS]) {
+	if (!existsSync(join('build/themes', `${slug}.css`))) problems.push(`the theme ${slug} is not in the build`);
 }
 
 // The clinical-use notice must reach the browser in every locale.

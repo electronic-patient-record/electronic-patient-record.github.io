@@ -2,7 +2,7 @@
 
 Byggestatus, gennemgangsstatus og projekttal.
 
-Et øjebliksbillede fra 5. november 2026. Den aktuelle version er den genererede [implementeringsstatus](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md), og [ændringsloggen](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) angiver, hvad hver ændring ikke gjorde eller verificerede.
+Et øjebliksbillede fra 23. december 2026. Den aktuelle version er den genererede [implementeringsstatus](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md), og [ændringsloggen](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) angiver, hvad hver ændring ikke gjorde eller verificerede.
 
 ## Oversigt
 
@@ -22,14 +22,14 @@ Talt fra kildetræet. Testtallene tæller skrevne tests, ikke tests, der består
 
 | Oplysning | Værdi |
 |---|---|
-| Tjenestens version | 0.1.0 |
-| Matcherens version | 0.7.0 |
-| Brugergrænsefladens version | 0.1.0 |
-| Databasemigreringer | 26 |
-| Routeregistreringer | 79 |
-| Tjenestetests | 631 og desuden 168, der kræver en database |
-| Matchertests | 110 |
-| Enhedstests af brugergrænsefladen | 300 |
-| End-to-end-tests af brugergrænsefladen | 95 |
-| Opgaver udført | 69 |
-| Opgaver åbne | 328 |
+| Tjenestens version | 0.4.0 |
+| Matcherens version | 0.11.0 |
+| Brugergrænsefladens version | 0.4.0 |
+| Databasemigreringer | 62 |
+| Routeregistreringer | 174 |
+| Tjenestetests | 1384 og desuden 376, der kræver en database |
+| Matchertests | 160 |
+| Enhedstests af brugergrænsefladen | 692 |
+| End-to-end-tests af brugergrænsefladen | 226 |
+| Opgaver udført | 345 |
+| Opgaver åbne | 520 |

@@ -62,4 +62,4 @@ Rust and loco.rs, PostgreSQL 18, SvelteKit and Svelte 5, Lily Design System.
 
 ## International use
 
-National rules are held in packs, not in the core. The clinician interface has 10 locales, which are machine-written until reviewed by speakers.
+National rules are held in packs, not in the core. The clinician interface has 52 locales, which are machine-written until reviewed by speakers.

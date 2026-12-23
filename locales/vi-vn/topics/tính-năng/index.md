@@ -24,7 +24,7 @@ Mọi lượt đọc và ghi, trong một dấu vết được bảo vệ bằng
 
 ### Dữ liệu lâm sàng ban đầu
 
-Dị ứng, quan sát, ảnh bệnh nhân và yêu cầu chỉnh sửa. Các dấu hiệu sinh tồn cho biết từng chỉ số được đo lúc nào và được ghi lúc nào.
+Dị ứng, quan sát, ảnh bệnh nhân và yêu cầu chỉnh sửa. Các dấu hiệu sinh tồn cho biết từng chỉ số được đo lúc nào và được ghi lúc nào. Ngoài ra còn có danh sách vấn đề, thiết bị cấy ghép, kết quả xét nghiệm có chữ ký xác nhận của bác sĩ và nhãn bảo mật che một số mục.
 
 ### Báo cáo tử vong
 
@@ -44,14 +44,13 @@ Chuyển tuyến kèm danh sách công việc. Một chuyển tuyến không có
 
 ### Giao diện cho bác sĩ lâm sàng
 
-SvelteKit với backend-for-frontend: trình duyệt không giữ token nào. Mười ngôn ngữ do máy viết.
+SvelteKit với backend-for-frontend: trình duyệt không giữ token nào. 52 thiết lập ngôn ngữ và khu vực do máy viết.
 
 ## Đã thiết kế, chưa xây dựng
 
 Mỗi mục sau đều có đặc tả hoặc trang nghiên cứu, và chưa có mã.
 
-- Phần lớn hồ sơ lâm sàng: lượt khám, y lệnh, kết quả, ghi chú và kê đơn
-- Nhãn bảo mật trên nội dung lâm sàng, để việc che áp dụng cho nội dung đó
+- Phần lớn hồ sơ lâm sàng: lượt khám, y lệnh, ghi chú và kê đơn
 - Các lộ trình chăm sóc do bác sĩ lâm sàng thiết kế và thiết kế lại
 - Hồ sơ theo bối cảnh cho chăm sóc cấp tính, cộng đồng và sức khỏe tâm thần, và các góc nhìn theo chuyên khoa
 - Bố cục di động cho hồ sơ

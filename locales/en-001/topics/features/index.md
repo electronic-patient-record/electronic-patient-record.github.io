@@ -24,7 +24,7 @@ Every read and write, in a trail protected by database triggers and verifiable b
 
 ### Initial clinical data
 
-Allergies, observations, patient photos, and amendment requests. Vital signs show when each was measured and when it was written.
+Allergies, observations, patient photos, and amendment requests. Vital signs show when each was measured and when it was written. Also a problem list, implants, test results with sign-off, and security labels that mask some entries.
 
 ### Reports of death
 
@@ -44,14 +44,13 @@ FHIR R4 and R5 reads for Patient, AllergyIntolerance and Observation. An inbound
 
 ### Clinician interface
 
-SvelteKit with a backend-for-frontend: the browser holds no token. Ten machine-written locales.
+SvelteKit with a backend-for-frontend: the browser holds no token. 52 machine-written locales.
 
 ## Designed, not built
 
 Each of these has a specification or research page, and no code yet.
 
-- Most of the clinical record: encounters, orders, results, notes and prescribing
-- Security labels on clinical content, so that masking applies to it
+- Most of the clinical record: encounters, orders, notes and prescribing
 - Care pathways designed and redesigned by clinicians
 - Setting profiles for acute, community and mental health, and specialty views
 - Mobile layouts for the record

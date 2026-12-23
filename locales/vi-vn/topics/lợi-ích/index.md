@@ -62,4 +62,4 @@ Rust và loco.rs, PostgreSQL 18, SvelteKit và Svelte 5, Lily Design System.
 
 ## Sử dụng quốc tế
 
-Các quy tắc quốc gia nằm trong các gói, không nằm trong lõi. Giao diện cho bác sĩ lâm sàng có 10 ngôn ngữ, do máy viết cho đến khi có người nói xem lại.
+Các quy tắc quốc gia nằm trong các gói, không nằm trong lõi. Giao diện cho bác sĩ lâm sàng có 52 thiết lập ngôn ngữ và khu vực, do máy viết cho đến khi có người nói xem lại.

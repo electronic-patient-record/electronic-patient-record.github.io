@@ -24,7 +24,7 @@ Hver læsning og skrivning, i et spor beskyttet af databasetriggere og verificer
 
 ### Første kliniske data
 
-Allergier, observationer, patientfotos og anmodninger om rettelse. Vitale tegn viser, hvornår hvert enkelt blev målt, og hvornår det blev skrevet ind.
+Allergier, observationer, patientfotos og anmodninger om rettelse. Vitale tegn viser, hvornår hvert enkelt blev målt, og hvornår det blev skrevet ind. Desuden en problemliste, implantater, prøvesvar med klinikerens godkendelse og sikkerhedsmærker, der maskerer visse poster.
 
 ### Dødsmeldinger
 
@@ -44,14 +44,13 @@ FHIR R4- og R5-læsning for Patient, AllergyIntolerance og Observation. Et indg�
 
 ### Klinikergrænseflade
 
-SvelteKit med en backend-for-frontend: browseren holder ingen token. Ti maskinskrevne sprogindstillinger.
+SvelteKit med en backend-for-frontend: browseren holder ingen token. 52 maskinskrevne sprogindstillinger.
 
 ## Designet, ikke bygget
 
 Hvert af disse punkter har en specifikation eller en forskningsside og endnu ingen kode.
 
-- Det meste af den kliniske journal: kontakter, ordinationer, svar, notater og ordination af medicin
-- Sikkerhedsmærker på klinisk indhold, så maskering gælder for det
+- Det meste af den kliniske journal: kontakter, ordinationer, notater og ordination af medicin
 - Behandlingsforløb designet og redesignet af klinikere
 - Miljøprofiler for akut behandling, nærsundhed og psykiatri samt specialevisninger
 - Mobile layouts til journalen

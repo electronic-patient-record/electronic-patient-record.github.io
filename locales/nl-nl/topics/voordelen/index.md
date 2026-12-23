@@ -62,4 +62,4 @@ Rust en loco.rs, PostgreSQL 18, SvelteKit en Svelte 5, Lily Design System.
 
 ## Internationaal gebruik
 
-Nationale regels staan in pakketten, niet in de kern. De interface voor clinici heeft 10 landinstellingen, die door een machine zijn geschreven totdat sprekers ze hebben nagekeken.
+Nationale regels staan in pakketten, niet in de kern. De interface voor clinici heeft 52 landinstellingen, die door een machine zijn geschreven totdat sprekers ze hebben nagekeken.

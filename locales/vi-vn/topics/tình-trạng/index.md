@@ -2,7 +2,7 @@
 
 Tình trạng bản dựng, tình trạng xem xét và các số liệu của dự án.
 
-Ảnh chụp ngày 5 tháng 11 năm 2026. Phiên bản cập nhật là [tình trạng triển khai](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) được sinh ra, và [nhật ký thay đổi](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) nêu điều gì mỗi thay đổi chưa làm hoặc chưa kiểm chứng.
+Ảnh chụp ngày 23 tháng 12 năm 2026. Phiên bản cập nhật là [tình trạng triển khai](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) được sinh ra, và [nhật ký thay đổi](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) nêu điều gì mỗi thay đổi chưa làm hoặc chưa kiểm chứng.
 
 ## Tóm tắt
 
@@ -22,14 +22,14 @@ Dự án là một bộ khung. Đã có mã cho các mục trong "Đã xây dự
 
 | Mục | Giá trị |
 |---|---|
-| Phiên bản dịch vụ | 0.1.0 |
-| Phiên bản bộ đối chiếu | 0.7.0 |
-| Phiên bản giao diện người dùng | 0.1.0 |
-| Di chuyển cơ sở dữ liệu | 26 |
-| Đăng ký tuyến | 79 |
-| Kiểm thử dịch vụ | 631, cộng 168 cần cơ sở dữ liệu |
-| Kiểm thử bộ đối chiếu | 110 |
-| Kiểm thử đơn vị giao diện người dùng | 300 |
-| Kiểm thử đầu cuối giao diện người dùng | 95 |
-| Công việc đã xong | 69 |
-| Công việc còn mở | 328 |
+| Phiên bản dịch vụ | 0.4.0 |
+| Phiên bản bộ đối chiếu | 0.11.0 |
+| Phiên bản giao diện người dùng | 0.4.0 |
+| Di chuyển cơ sở dữ liệu | 62 |
+| Đăng ký tuyến | 174 |
+| Kiểm thử dịch vụ | 1384, cộng 376 cần cơ sở dữ liệu |
+| Kiểm thử bộ đối chiếu | 160 |
+| Kiểm thử đơn vị giao diện người dùng | 692 |
+| Kiểm thử đầu cuối giao diện người dùng | 226 |
+| Công việc đã xong | 345 |
+| Công việc còn mở | 520 |

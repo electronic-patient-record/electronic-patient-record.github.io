@@ -24,7 +24,7 @@ Jeder Lese- und Schreibzugriff in einem Protokoll, das durch Datenbank-Trigger g
 
 ### Erste klinische Daten
 
-Allergien, Beobachtungen, Patientenfotos und Änderungsanträge. Vitalzeichen zeigen, wann jedes gemessen und wann es eingetragen wurde.
+Allergien, Beobachtungen, Patientenfotos und Änderungsanträge. Vitalzeichen zeigen, wann jedes gemessen und wann es eingetragen wurde. Dazu eine Problemliste, Implantate, Befunde mit Abzeichnung und Sicherheitskennzeichnungen, die einige Einträge maskieren.
 
 ### Todesmeldungen
 
@@ -44,14 +44,13 @@ FHIR-R4- und R5-Lesezugriffe für Patient, AllergyIntolerance und Observation. E
 
 ### Oberfläche für Klinikpersonal
 
-SvelteKit mit einem Backend-for-Frontend: Der Browser hält kein Token. Zehn maschinell erstellte Sprachvarianten.
+SvelteKit mit einem Backend-for-Frontend: Der Browser hält kein Token. 52 maschinell erstellte Sprachvarianten.
 
 ## Entworfen, nicht gebaut
 
 Für jeden dieser Punkte gibt es eine Spezifikation oder eine Recherche-Seite, aber noch keinen Code.
 
-- Der größte Teil der klinischen Akte: Kontakte, Anordnungen, Befunde, Notizen und Verordnung
-- Sicherheitskennzeichnungen für klinische Inhalte, damit Maskierung auf sie angewendet wird
+- Der größte Teil der klinischen Akte: Kontakte, Anordnungen, Notizen und Verordnung
 - Behandlungspfade, die von Klinikpersonal entworfen und überarbeitet werden
 - Einrichtungsprofile für Akut-, Gemeinde- und psychiatrische Versorgung sowie Fachansichten
 - Mobile Layouts für die Akte

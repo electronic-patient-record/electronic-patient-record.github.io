@@ -62,4 +62,4 @@ Rust a loco.rs, PostgreSQL 18, SvelteKit a Svelte 5, Lily Design System.
 
 ## Defnydd rhyngwladol
 
-Cedwir rheolau cenedlaethol mewn pecynnau, nid yn y craidd. Mae gan ryngwyneb y clinigwyr 10 locale, sydd wedi’u hysgrifennu gan beiriant nes bydd siaradwyr yn eu hadolygu.
+Cedwir rheolau cenedlaethol mewn pecynnau, nid yn y craidd. Mae gan ryngwyneb y clinigwyr 52 locale, sydd wedi’u hysgrifennu gan beiriant nes bydd siaradwyr yn eu hadolygu.

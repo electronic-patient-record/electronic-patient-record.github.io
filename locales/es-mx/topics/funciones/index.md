@@ -24,7 +24,7 @@ Cada lectura y escritura, en un rastro protegido por disparadores de la base de 
 
 ### Datos clínicos iniciales
 
-Alergias, observaciones, fotografías de pacientes y solicitudes de rectificación. Las constantes vitales muestran cuándo se midió cada una y cuándo se escribió.
+Alergias, observaciones, fotografías de pacientes y solicitudes de rectificación. Las constantes vitales muestran cuándo se midió cada una y cuándo se escribió. También una lista de problemas, implantes, resultados de pruebas con firma del clínico y etiquetas de seguridad que enmascaran algunas entradas.
 
 ### Notificaciones de fallecimiento
 
@@ -44,14 +44,13 @@ Lecturas FHIR R4 y R5 de Patient, AllergyIntolerance y Observation. Un flujo ADT
 
 ### Interfaz para clínicos
 
-SvelteKit con un backend para el frontend: el navegador no guarda ningún token. Diez configuraciones regionales escritas por máquina.
+SvelteKit con un backend para el frontend: el navegador no guarda ningún token. 52 configuraciones regionales escritas por máquina.
 
 ## Diseñado, no construido
 
 Cada uno de estos elementos tiene una especificación o una página de investigación, y todavía ningún código.
 
-- Gran parte del registro clínico: encuentros, órdenes, resultados, notas y prescripción
-- Etiquetas de seguridad en el contenido clínico, para que se les aplique el enmascaramiento
+- Gran parte del registro clínico: encuentros, órdenes, notas y prescripción
 - Vías asistenciales diseñadas y rediseñadas por clínicos
 - Perfiles de entorno para atención aguda, comunitaria y de salud mental, y vistas por especialidad
 - Diseños para celular de el registro

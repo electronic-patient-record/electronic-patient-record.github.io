@@ -24,7 +24,7 @@ Elke leesactie en elke schrijfactie, in een spoor dat is beschermd door database
 
 ### Eerste klinische gegevens
 
-Allergieën, waarnemingen, patiëntfoto’s en verzoeken tot correctie. Vitale functies tonen wanneer elk is gemeten en wanneer het is vastgelegd.
+Allergieën, waarnemingen, patiëntfoto’s en verzoeken tot correctie. Vitale functies tonen wanneer elk is gemeten en wanneer het is vastgelegd. Ook een probleemlijst, implantaten, uitslagen met aftekening door een zorgverlener, en beveiligingslabels die sommige vermeldingen maskeren.
 
 ### Meldingen van overlijden
 
@@ -44,14 +44,13 @@ FHIR R4- en R5-leestoegang voor Patient, AllergyIntolerance en Observation. Een 
 
 ### Interface voor clinici
 
-SvelteKit met een backend-for-frontend: de browser bewaart geen token. Tien door een machine geschreven landinstellingen.
+SvelteKit met een backend-for-frontend: de browser bewaart geen token. 52 door een machine geschreven landinstellingen.
 
 ## Ontworpen, niet gebouwd
 
 Voor elk van deze onderdelen is er een specificatie of onderzoekspagina, en nog geen code.
 
-- Het grootste deel van het klinisch dossier: contacten, opdrachten, uitslagen, notities en voorschrijven
-- Beveiligingslabels op klinische inhoud, zodat maskering erop van toepassing is
+- Het grootste deel van het klinisch dossier: contacten, opdrachten, notities en voorschrijven
 - Zorgpaden die door clinici worden ontworpen en herontworpen
 - Settingprofielen voor acute, wijk- en geestelijke gezondheidszorg, en specialismeweergaven
 - Mobiele indelingen voor het dossier

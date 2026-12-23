@@ -62,4 +62,4 @@ Rust na loco.rs, PostgreSQL 18, SvelteKit na Svelte 5, Lily Design System.
 
 ## Matumizi ya kimataifa
 
-Kanuni za kitaifa huhifadhiwa katika vifurushi, si kwenye kiini. Kiolesura cha wataalamu wa kliniki kina lugha na maeneo 10, yaliyoandikwa na mashine hadi yakaguliwe na wazungumzaji.
+Kanuni za kitaifa huhifadhiwa katika vifurushi, si kwenye kiini. Kiolesura cha wataalamu wa kliniki kina lugha na maeneo 52, yaliyoandikwa na mashine hadi yakaguliwe na wazungumzaji.

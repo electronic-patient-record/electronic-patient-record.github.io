@@ -62,4 +62,4 @@ Rust og loco.rs, PostgreSQL 18, SvelteKit og Svelte 5, Lily Design System.
 
 ## International brug
 
-Nationale regler ligger i pakker, ikke i kernen. Klinikergrænsefladen har 10 sprogindstillinger, som er maskinskrevne, indtil talere har gennemgået dem.
+Nationale regler ligger i pakker, ikke i kernen. Klinikergrænsefladen har 52 sprogindstillinger, som er maskinskrevne, indtil talere har gennemgået dem.

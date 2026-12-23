@@ -24,7 +24,7 @@ Toda leitura e escrita, numa trilha protegida por gatilhos do banco de dados e v
 
 ### Dados clínicos iniciais
 
-Alergias, observações, fotos de pacientes e pedidos de retificação. Os sinais vitais mostram quando cada um foi medido e quando foi registrado.
+Alergias, observações, fotos de pacientes e pedidos de retificação. Os sinais vitais mostram quando cada um foi medido e quando foi registrado. Também uma lista de problemas, implantes, resultados de exames com assinatura do clínico e rótulos de segurança que mascaram algumas entradas.
 
 ### Comunicações de óbito
 
@@ -44,14 +44,13 @@ Leituras FHIR R4 e R5 para Patient, AllergyIntolerance e Observation. Um fluxo A
 
 ### Interface para clínicos
 
-SvelteKit com um backend para o frontend: o navegador não guarda nenhum token. Dez localidades escritas por máquina.
+SvelteKit com um backend para o frontend: o navegador não guarda nenhum token. 52 localidades escritas por máquina.
 
 ## Projetado, não construído
 
 Cada um destes itens tem uma especificação ou uma página de pesquisa, e ainda nenhum código.
 
-- A maior parte do registro clínico: atendimentos, pedidos, resultados, notas e prescrição
-- Rótulos de segurança no conteúdo clínico, para que o mascaramento se aplique a ele
+- A maior parte do registro clínico: atendimentos, pedidos, notas e prescrição
 - Linhas de cuidado projetadas e reprojetadas por clínicos
 - Perfis de ambiente para cuidado agudo, comunitário e de saúde mental, e visões por especialidade
 - Layouts para celular do registro

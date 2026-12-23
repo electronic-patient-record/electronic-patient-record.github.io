@@ -62,4 +62,4 @@ Rust y loco.rs, PostgreSQL 18, SvelteKit y Svelte 5, Lily Design System.
 
 ## Uso internacional
 
-Las normas nacionales se guardan en paquetes, no en el núcleo. La interfaz para clínicos tiene 10 configuraciones regionales, escritas por máquina hasta que las revisen hablantes.
+Las normas nacionales se guardan en paquetes, no en el núcleo. La interfaz para clínicos tiene 52 configuraciones regionales, escritas por máquina hasta que las revisen hablantes.

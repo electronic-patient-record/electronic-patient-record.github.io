@@ -62,4 +62,4 @@ Rust dan loco.rs, PostgreSQL 18, SvelteKit dan Svelte 5, Lily Design System.
 
 ## Penggunaan internasional
 
-Aturan nasional disimpan dalam paket, bukan di inti. Antarmuka klinisi memiliki 10 lokal, yang ditulis oleh mesin sampai ditinjau oleh penutur.
+Aturan nasional disimpan dalam paket, bukan di inti. Antarmuka klinisi memiliki 52 lokal, yang ditulis oleh mesin sampai ditinjau oleh penutur.

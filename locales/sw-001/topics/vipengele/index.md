@@ -24,7 +24,7 @@ Kila usomaji na uandishi, katika mkondo unaolindwa na vichochezi vya hifadhidata
 
 ### Data ya awali ya kliniki
 
-Mzio, uchunguzi, picha za wagonjwa na maombi ya marekebisho. Dalili muhimu za mwili zinaonyesha kila moja ilipimwa lini na ilipoandikwa lini.
+Mzio, uchunguzi, picha za wagonjwa na maombi ya marekebisho. Dalili muhimu za mwili zinaonyesha kila moja ilipimwa lini na ilipoandikwa lini. Pia orodha ya matatizo, vipandikizi, matokeo ya vipimo yenye saini ya mtaalamu wa kliniki, na lebo za usalama zinazoficha baadhi ya maingizo.
 
 ### Taarifa za kifo
 
@@ -44,14 +44,13 @@ Usomaji wa FHIR R4 na R5 kwa Patient, AllergyIntolerance na Observation. Mkondo 
 
 ### Kiolesura cha wataalamu wa kliniki
 
-SvelteKit yenye backend-for-frontend: kivinjari hakishikilii tokeni yoyote. Lugha na maeneo kumi yaliyoandikwa na mashine.
+SvelteKit yenye backend-for-frontend: kivinjari hakishikilii tokeni yoyote. Lugha na maeneo 52 yaliyoandikwa na mashine.
 
 ## Vimesanifiwa, havijajengwa
 
 Kila kimoja kati ya hivi kina vipimo au ukurasa wa utafiti, na bado hakina msimbo.
 
-- Sehemu kubwa ya rekodi ya kliniki: mikutano ya huduma, maagizo, matokeo, maelezo na kuandika dawa
-- Lebo za usalama kwenye maudhui ya kliniki, ili ufichaji uyatumike
+- Sehemu kubwa ya rekodi ya kliniki: mikutano ya huduma, maagizo, maelezo na kuandika dawa
 - Njia za huduma zinazosanifiwa na kusanifiwa upya na wataalamu wa kliniki
 - Wasifu wa mazingira kwa huduma ya papo hapo, ya jamii na ya afya ya akili, na mionekano ya utaalamu
 - Mipangilio ya simu kwa rekodi

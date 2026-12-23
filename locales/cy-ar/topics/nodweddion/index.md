@@ -24,7 +24,7 @@ Pob darlleniad ac ysgrifeniad, mewn llwybr a warchodir gan sbardunau cronfa ddat
 
 ### Data clinigol cychwynnol
 
-Alergeddau, arsylwadau, lluniau cleifion a cheisiadau am ddiwygiad. Mae arwyddion hanfodol yn dangos pryd y cawsant eu mesur a phryd y cawsant eu hysgrifennu.
+Alergeddau, arsylwadau, lluniau cleifion a cheisiadau am ddiwygiad. Mae arwyddion hanfodol yn dangos pryd y cawsant eu mesur a phryd y cawsant eu hysgrifennu. Hefyd restr broblemau, mewnblaniadau, canlyniadau profion gyda llofnod clinigydd, a labeli diogelwch sy’n cuddio rhai cofnodion.
 
 ### Adroddiadau am farwolaeth
 
@@ -44,14 +44,13 @@ Darlleniadau FHIR R4 ac R5 ar gyfer Patient, AllergyIntolerance ac Observation. 
 
 ### Rhyngwyneb clinigwyr
 
-SvelteKit gyda backend-for-frontend: nid yw’r porwr yn dal unrhyw docyn. Deg locale wedi’u hysgrifennu gan beiriant.
+SvelteKit gyda backend-for-frontend: nid yw’r porwr yn dal unrhyw docyn. 52 locale wedi’u hysgrifennu gan beiriant.
 
 ## Wedi’i ddylunio, heb ei adeiladu
 
 Mae gan bob un o’r rhain fanyleb neu dudalen ymchwil, a dim cod eto.
 
-- Y rhan fwyaf o’r cofnod clinigol: cyfarfyddiadau, archebion, canlyniadau, nodiadau a rhagnodi
-- Labeli diogelwch ar gynnwys clinigol, fel bod cuddio’n berthnasol iddo
+- Y rhan fwyaf o’r cofnod clinigol: cyfarfyddiadau, archebion, nodiadau a rhagnodi
 - Llwybrau gofal wedi’u dylunio a’u hailddylunio gan glinigwyr
 - Proffiliau lleoliad ar gyfer acíwt, cymuned ac iechyd meddwl, a golygon arbenigedd
 - Cynlluniau symudol ar gyfer y cofnod

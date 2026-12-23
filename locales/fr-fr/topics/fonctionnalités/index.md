@@ -24,7 +24,7 @@ Chaque lecture et chaque écriture, dans une piste protégée par des déclenche
 
 ### Premières données cliniques
 
-Allergies, observations, photos de patients et demandes de rectification. Les constantes vitales indiquent quand chacune a été mesurée et quand elle a été saisie.
+Allergies, observations, photos de patients et demandes de rectification. Les constantes vitales indiquent quand chacune a été mesurée et quand elle a été saisie. Également une liste de problèmes, les implants, les résultats d’examens avec validation par un clinicien, et des étiquettes de sécurité qui masquent certaines entrées.
 
 ### Signalements de décès
 
@@ -44,14 +44,13 @@ Lectures FHIR R4 et R5 pour Patient, AllergyIntolerance et Observation. Un flux 
 
 ### Interface pour cliniciens
 
-SvelteKit avec un backend pour le frontend : le navigateur ne détient aucun jeton. Dix paramètres régionaux rédigés par machine.
+SvelteKit avec un backend pour le frontend : le navigateur ne détient aucun jeton. 52 paramètres régionaux rédigés par machine.
 
 ## Conçu, non réalisé
 
 Chacun de ces éléments a une spécification ou une page de recherche, et pas encore de code.
 
-- L’essentiel du dossier clinique : rencontres, prescriptions, résultats, notes et prescription de médicaments
-- Des étiquettes de sécurité sur le contenu clinique, pour que le masquage s’y applique
+- L’essentiel du dossier clinique : rencontres, prescriptions, notes et prescription de médicaments
 - Des parcours de soins conçus et remaniés par des cliniciens
 - Des profils de cadre pour les soins aigus, communautaires et de santé mentale, et des vues par spécialité
 - Des mises en page mobiles pour le dossier

@@ -62,4 +62,4 @@ Rust e loco.rs, PostgreSQL 18, SvelteKit e Svelte 5, Lily Design System.
 
 ## Uso internacional
 
-As regras nacionais ficam em pacotes, não no núcleo. A interface para clínicos tem 10 localidades, escritas por máquina até serem revisadas por falantes.
+As regras nacionais ficam em pacotes, não no núcleo. A interface para clínicos tem 52 localidades, escritas por máquina até serem revisadas por falantes.

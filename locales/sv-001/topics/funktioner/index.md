@@ -24,7 +24,7 @@ All läsning och skrivning, i ett spår som skyddas av databastriggrar och kan v
 
 ### Första kliniska data
 
-Allergier, observationer, patientfoton och begäran om ändring. Vitalparametrar visar när var och en mättes och när den skrevs in.
+Allergier, observationer, patientfoton och begäran om ändring. Vitalparametrar visar när var och en mättes och när den skrevs in. Även en problemlista, implantat, provsvar med klinikerns signering och säkerhetsetiketter som maskerar vissa poster.
 
 ### Dödsmeddelanden
 
@@ -44,14 +44,13 @@ FHIR R4- och R5-läsning för Patient, AllergyIntolerance och Observation. Ett i
 
 ### Klinikergränssnitt
 
-SvelteKit med en backend-for-frontend: webbläsaren håller ingen token. Tio maskinskrivna språkinställningar.
+SvelteKit med en backend-for-frontend: webbläsaren håller ingen token. 52 maskinskrivna språkinställningar.
 
 ## Utformat, inte byggt
 
 Var och en av dessa har en specifikation eller en forskningssida, och ännu ingen kod.
 
-- Det mesta av den kliniska journalen: kontakter, ordinationer, svar, anteckningar och förskrivning
-- Säkerhetsetiketter på kliniskt innehåll, så att maskning gäller för det
+- Det mesta av den kliniska journalen: kontakter, ordinationer, anteckningar och förskrivning
 - Vårdförlopp som utformas och omformas av kliniker
 - Miljöprofiler för akut vård, närvård och psykiatri, och specialitetsvyer
 - Mobila layouter för journalen

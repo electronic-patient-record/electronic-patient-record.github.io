@@ -24,7 +24,7 @@ Setiap pembacaan dan penulisan, dalam jejak yang dilindungi oleh trigger basis d
 
 ### Data klinis awal
 
-Alergi, observasi, foto pasien, dan permintaan perubahan. Tanda vital menunjukkan kapan masing-masing diukur dan kapan ditulis.
+Alergi, observasi, foto pasien, dan permintaan perubahan. Tanda vital menunjukkan kapan masing-masing diukur dan kapan ditulis. Juga daftar masalah, implan, hasil pemeriksaan dengan tanda tangan klinisi, dan label keamanan yang menyamarkan sebagian entri.
 
 ### Laporan kematian
 
@@ -44,14 +44,13 @@ Pembacaan FHIR R4 dan R5 untuk Patient, AllergyIntolerance, dan Observation. Ump
 
 ### Antarmuka klinisi
 
-SvelteKit dengan backend-for-frontend: browser tidak menyimpan token apa pun. Sepuluh lokal yang ditulis oleh mesin.
+SvelteKit dengan backend-for-frontend: browser tidak menyimpan token apa pun. 52 lokal yang ditulis oleh mesin.
 
 ## Dirancang, belum dibuat
 
 Masing-masing dari ini memiliki spesifikasi atau halaman riset, dan belum ada kode.
 
-- Sebagian besar rekam klinis: kunjungan, order, hasil, catatan, dan peresepan
-- Label keamanan pada konten klinis, agar penyamaran berlaku padanya
+- Sebagian besar rekam klinis: kunjungan, order, catatan, dan peresepan
 - Alur perawatan yang dirancang dan dirancang ulang oleh klinisi
 - Profil lingkungan untuk perawatan akut, komunitas, dan kesehatan jiwa, serta tampilan menurut spesialisasi
 - Tata letak seluler untuk rekam medis

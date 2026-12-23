@@ -62,4 +62,4 @@ Rust und loco.rs, PostgreSQL 18, SvelteKit und Svelte 5, Lily Design System.
 
 ## Internationale Nutzung
 
-Nationale Regeln liegen in Paketen, nicht im Kern. Die Oberfläche für Klinikpersonal gibt es in 10 Sprachvarianten, die maschinell erstellt sind, bis Sprechende sie geprüft haben.
+Nationale Regeln liegen in Paketen, nicht im Kern. Die Oberfläche für Klinikpersonal gibt es in 52 Sprachvarianten, die maschinell erstellt sind, bis Sprechende sie geprüft haben.

@@ -62,4 +62,4 @@ Rust et loco.rs, PostgreSQL 18, SvelteKit et Svelte 5, Lily Design System.
 
 ## Usage international
 
-Les règles nationales sont conservées dans des paquets, et non dans le noyau. L’interface pour cliniciens existe dans 10 paramètres régionaux, rédigés par machine jusqu’à leur relecture par des locuteurs.
+Les règles nationales sont conservées dans des paquets, et non dans le noyau. L’interface pour cliniciens existe dans 52 paramètres régionaux, rédigés par machine jusqu’à leur relecture par des locuteurs.

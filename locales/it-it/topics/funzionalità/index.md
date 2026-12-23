@@ -24,7 +24,7 @@ Ogni lettura e scrittura, in una traccia protetta da trigger del database e veri
 
 ### Dati clinici iniziali
 
-Allergie, osservazioni, foto dei pazienti e richieste di rettifica. I segni vitali mostrano quando ciascuno è stato misurato e quando è stato scritto.
+Allergie, osservazioni, foto dei pazienti e richieste di rettifica. I segni vitali mostrano quando ciascuno è stato misurato e quando è stato scritto. Inoltre un elenco dei problemi, gli impianti, i risultati degli esami con firma del clinico ed etichette di sicurezza che oscurano alcune voci.
 
 ### Segnalazioni di decesso
 
@@ -44,14 +44,13 @@ Letture FHIR R4 e R5 per Patient, AllergyIntolerance e Observation. Un flusso AD
 
 ### Interfaccia per i clinici
 
-SvelteKit con un backend per il frontend: il browser non conserva alcun token. Dieci impostazioni regionali scritte a macchina.
+SvelteKit con un backend per il frontend: il browser non conserva alcun token. 52 impostazioni regionali scritte a macchina.
 
 ## Progettato, non realizzato
 
 Ognuno di questi elementi ha una specifica o una pagina di ricerca, e ancora nessun codice.
 
-- La maggior parte della cartella clinica: incontri, ordini, risultati, note e prescrizione
-- Etichette di sicurezza sui contenuti clinici, perché vi si applichi l’oscuramento
+- La maggior parte della cartella clinica: incontri, ordini, note e prescrizione
 - Percorsi di cura progettati e riprogettati dai clinici
 - Profili di contesto per l’assistenza acuta, territoriale e di salute mentale, e viste per specialità
 - Layout mobili per la cartella

@@ -2,7 +2,7 @@
 
 构建状态、审查状态和项目数据。
 
-2026 年 11 月 5 日的快照。最新版本是自动生成的[实现状态](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md)，[变更日志](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md)说明每项更改未做或未验证的内容。
+2026 年 12 月 23 日的快照。最新版本是自动生成的[实现状态](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md)，[变更日志](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md)说明每项更改未做或未验证的内容。
 
 ## 概要
 
@@ -22,14 +22,14 @@
 
 | 事实 | 数值 |
 |---|---|
-| 服务版本 | 0.1.0 |
-| 匹配器版本 | 0.7.0 |
-| 用户界面版本 | 0.1.0 |
-| 数据库迁移 | 26 |
-| 路由注册 | 79 |
-| 服务测试 | 631 项，另有 168 项需要数据库 |
-| 匹配器测试 | 110 |
-| 用户界面单元测试 | 300 |
-| 用户界面端到端测试 | 95 |
-| 已完成任务 | 69 |
-| 待完成任务 | 328 |
+| 服务版本 | 0.4.0 |
+| 匹配器版本 | 0.11.0 |
+| 用户界面版本 | 0.4.0 |
+| 数据库迁移 | 62 |
+| 路由注册 | 174 |
+| 服务测试 | 1384 项，另有 376 项需要数据库 |
+| 匹配器测试 | 160 |
+| 用户界面单元测试 | 692 |
+| 用户界面端到端测试 | 226 |
+| 已完成任务 | 345 |
+| 待完成任务 | 520 |

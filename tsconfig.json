@@ -4,7 +4,8 @@
 		"sourceMap": true,
 		"strict": true,
 		"types": [
-			"node"
+			"node",
+			"$app/types"
 		]
 	},
 	"include": [

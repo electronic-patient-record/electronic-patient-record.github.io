@@ -108,7 +108,7 @@
 		</nav>
 		<PickerBar
 			class="site-pickers"
-			labels={t.pickers}
+			messages={t.pickers}
 			{links}
 			searchProps={{ action: data.searchHref, placeholder: t.pickers.search }}
 			themesUrl="/themes/"

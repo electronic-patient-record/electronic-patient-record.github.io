@@ -2,7 +2,7 @@
 
 Estado da construção, estado da revisão e números do projeto.
 
-Um retrato de 23 de dezembro de 2026. A versão atual é o [estado de implementação](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) gerado, e o [registo de alterações](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) informa o que cada alteração não fez ou não verificou.
+Um retrato de 24 de dezembro de 2026. A versão atual é o [estado de implementação](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) gerado, e o [registo de alterações](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) informa o que cada alteração não fez ou não verificou.
 
 ## Resumo
 
@@ -22,14 +22,14 @@ Contados a partir da árvore de código-fonte. Os números de testes contam test
 
 | Fato | Valor |
 |---|---|
-| Versão do serviço | 0.4.0 |
+| Versão do serviço | 0.5.0 |
 | Versão do módulo de correspondência | 0.11.0 |
-| Versão da interface do utilizador | 0.4.0 |
+| Versão da interface do utilizador | 0.5.0 |
 | Migrações do banco de dados | 62 |
 | Registos de rotas | 174 |
-| Testes do serviço | 1384, mais 376 que precisam de um banco de dados |
+| Testes do serviço | 1423, mais 384 que precisam de um banco de dados |
 | Testes do módulo de correspondência | 160 |
-| Testes unitários da interface do utilizador | 692 |
-| Testes de ponta a ponta da interface do utilizador | 226 |
-| Tarefas concluídas | 345 |
-| Tarefas abertas | 520 |
+| Testes unitários da interface do utilizador | 711 |
+| Testes de ponta a ponta da interface do utilizador | 227 |
+| Tarefas concluídas | 371 |
+| Tarefas abertas | 518 |

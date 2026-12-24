@@ -2,7 +2,7 @@
 
 Estado de la compilación, estado de la revisión y cifras del proyecto.
 
-Una instantánea del 23 de diciembre de 2026. La versión actualizada es el [estado de implementación](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) generado, y el [registro de cambios](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) indica lo que cada cambio no hizo o no verificó.
+Una instantánea del 24 de diciembre de 2026. La versión actualizada es el [estado de implementación](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) generado, y el [registro de cambios](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) indica lo que cada cambio no hizo o no verificó.
 
 ## Resumen
 
@@ -22,14 +22,14 @@ Contadas a partir del árbol de código fuente. Las cifras de pruebas cuentan pr
 
 | Dato | Valor |
 |---|---|
-| Versión del servicio | 0.4.0 |
+| Versión del servicio | 0.5.0 |
 | Versión del vinculador | 0.11.0 |
-| Versión de la interfaz de usuario | 0.4.0 |
+| Versión de la interfaz de usuario | 0.5.0 |
 | Migraciones de base de datos | 62 |
 | Registros de rutas | 174 |
-| Pruebas del servicio | 1384, más 376 que necesitan una base de datos |
+| Pruebas del servicio | 1423, más 384 que necesitan una base de datos |
 | Pruebas del vinculador | 160 |
-| Pruebas unitarias de la interfaz de usuario | 692 |
-| Pruebas de extremo a extremo de la interfaz de usuario | 226 |
-| Tareas hechas | 345 |
-| Tareas abiertas | 520 |
+| Pruebas unitarias de la interfaz de usuario | 711 |
+| Pruebas de extremo a extremo de la interfaz de usuario | 227 |
+| Tareas hechas | 371 |
+| Tareas abiertas | 518 |

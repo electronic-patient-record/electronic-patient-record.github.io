@@ -2,7 +2,7 @@
 
 Build status, review status and project figures.
 
-A snapshot from 23 December 2026. The live version is the generated [implementation status](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md), and the [changelog](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) says what each change did not do or verify.
+A snapshot from 24 December 2026. The live version is the generated [implementation status](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md), and the [changelog](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) says what each change did not do or verify.
 
 ## Summary
 
@@ -22,14 +22,14 @@ Counted from the source tree. Test figures count tests written, not tests passin
 
 | Fact | Value |
 |---|---|
-| Service version | 0.4.0 |
+| Service version | 0.5.0 |
 | Matcher version | 0.11.0 |
-| User interface version | 0.4.0 |
+| User interface version | 0.5.0 |
 | Database migrations | 62 |
 | Route registrations | 174 |
-| Service tests | 1384, plus 376 that need a database |
+| Service tests | 1423, plus 384 that need a database |
 | Matcher tests | 160 |
-| User interface unit tests | 692 |
-| User interface end-to-end tests | 226 |
-| Tasks done | 345 |
-| Tasks open | 520 |
+| User interface unit tests | 711 |
+| User interface end-to-end tests | 227 |
+| Tasks done | 371 |
+| Tasks open | 518 |

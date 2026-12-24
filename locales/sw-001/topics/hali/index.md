@@ -2,7 +2,7 @@
 
 Hali ya ujenzi, hali ya mapitio na takwimu za mradi.
 
-Picha ya hali ya tarehe 23 Desemba 2026. Toleo la sasa ni [hali ya utekelezaji](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) inayozalishwa, na [kumbukumbu ya mabadiliko](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) inaeleza kila badiliko lisilofanya au kuthibitisha nini.
+Picha ya hali ya tarehe 24 Desemba 2026. Toleo la sasa ni [hali ya utekelezaji](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) inayozalishwa, na [kumbukumbu ya mabadiliko](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) inaeleza kila badiliko lisilofanya au kuthibitisha nini.
 
 ## Muhtasari
 
@@ -22,14 +22,14 @@ Zimehesabiwa kutoka mti wa msimbo chanzo. Takwimu za majaribio zinahesabu majari
 
 | Ukweli | Thamani |
 |---|---|
-| Toleo la huduma | 0.4.0 |
+| Toleo la huduma | 0.5.0 |
 | Toleo la kilinganishi | 0.11.0 |
-| Toleo la kiolesura cha mtumiaji | 0.4.0 |
+| Toleo la kiolesura cha mtumiaji | 0.5.0 |
 | Uhamishaji wa hifadhidata | 62 |
 | Usajili wa njia | 174 |
-| Majaribio ya huduma | 1384, pamoja na 376 yanayohitaji hifadhidata |
+| Majaribio ya huduma | 1423, pamoja na 384 yanayohitaji hifadhidata |
 | Majaribio ya kilinganishi | 160 |
-| Majaribio ya kipimo cha kiolesura cha mtumiaji | 692 |
-| Majaribio ya mwanzo hadi mwisho ya kiolesura cha mtumiaji | 226 |
-| Kazi zilizokamilika | 345 |
-| Kazi zilizo wazi | 520 |
+| Majaribio ya kipimo cha kiolesura cha mtumiaji | 711 |
+| Majaribio ya mwanzo hadi mwisho ya kiolesura cha mtumiaji | 227 |
+| Kazi zilizokamilika | 371 |
+| Kazi zilizo wazi | 518 |

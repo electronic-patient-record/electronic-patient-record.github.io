@@ -2,7 +2,7 @@
 
 ビルドの状況、レビューの状況、プロジェクトの数値。
 
-2026年12月24日時点のスナップショットです。最新版は、生成される[実装状況](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md)で、[変更履歴](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md)には各変更が行わなかったこと、検証しなかったことが書かれています。
+2026年12月25日時点のスナップショットです。最新版は、生成される[実装状況](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md)で、[変更履歴](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md)には各変更が行わなかったこと、検証しなかったことが書かれています。
 
 ## 概要
 
@@ -22,14 +22,14 @@
 
 | 項目 | 値 |
 |---|---|
-| サービスのバージョン | 0.5.0 |
+| サービスのバージョン | 0.6.0 |
 | 照合機能のバージョン | 0.11.0 |
-| ユーザーインターフェースのバージョン | 0.5.0 |
-| データベースマイグレーション | 62 |
+| ユーザーインターフェースのバージョン | 0.6.0 |
+| データベースマイグレーション | 63 |
 | ルート登録 | 174 |
-| サービスのテスト | 1423、ほかにデータベースが必要なもの 384 |
+| サービスのテスト | 1424、ほかにデータベースが必要なもの 384 |
 | 照合機能のテスト | 160 |
 | ユーザーインターフェースのユニットテスト | 711 |
 | ユーザーインターフェースのエンドツーエンドテスト | 227 |
-| 完了したタスク | 371 |
+| 完了したタスク | 372 |
 | 未完了のタスク | 518 |

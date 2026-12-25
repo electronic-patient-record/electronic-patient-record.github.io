@@ -2,7 +2,7 @@
 
 Build-Stand, Prüfstand und Projektzahlen.
 
-Eine Momentaufnahme vom 24. Dezember 2026. Die aktuelle Fassung ist der erzeugte [Umsetzungsstand](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md), und das [Änderungsprotokoll](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) nennt, was jede Änderung nicht getan oder überprüft hat.
+Eine Momentaufnahme vom 25. Dezember 2026. Die aktuelle Fassung ist der erzeugte [Umsetzungsstand](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md), und das [Änderungsprotokoll](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) nennt, was jede Änderung nicht getan oder überprüft hat.
 
 ## Zusammenfassung
 
@@ -22,14 +22,14 @@ Aus dem Quellbaum gezählt. Die Testzahlen zählen geschriebene Tests, nicht Tes
 
 | Angabe | Wert |
 |---|---|
-| Version des Dienstes | 0.5.0 |
+| Version des Dienstes | 0.6.0 |
 | Version des Abgleichs | 0.11.0 |
-| Version der Benutzeroberfläche | 0.5.0 |
-| Datenbankmigrationen | 62 |
+| Version der Benutzeroberfläche | 0.6.0 |
+| Datenbankmigrationen | 63 |
 | Routenregistrierungen | 174 |
-| Tests des Dienstes | 1423, dazu 384, die eine Datenbank brauchen |
+| Tests des Dienstes | 1424, dazu 384, die eine Datenbank brauchen |
 | Tests des Abgleichs | 160 |
 | Unit-Tests der Benutzeroberfläche | 711 |
 | End-to-End-Tests der Benutzeroberfläche | 227 |
-| Erledigte Aufgaben | 371 |
+| Erledigte Aufgaben | 372 |
 | Offene Aufgaben | 518 |

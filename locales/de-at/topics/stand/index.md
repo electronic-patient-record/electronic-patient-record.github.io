@@ -23,13 +23,13 @@ Aus dem Quellbaum gezählt. Die Testzahlen zählen geschriebene Tests, nicht Tes
 | Angabe | Wert |
 |---|---|
 | Version des Dienstes | 0.6.0 |
-| Version des Abgleichs | 0.11.0 |
+| Version des Abgleichs | 0.12.0 |
 | Version der Benutzeroberfläche | 0.6.0 |
 | Datenbankmigrationen | 63 |
 | Routenregistrierungen | 174 |
-| Tests des Dienstes | 1424, dazu 384, die eine Datenbank brauchen |
-| Tests des Abgleichs | 160 |
+| Tests des Dienstes | 1430, dazu 387, die eine Datenbank brauchen |
+| Tests des Abgleichs | 167 |
 | Unit-Tests der Benutzeroberfläche | 711 |
 | End-to-End-Tests der Benutzeroberfläche | 227 |
 | Erledigte Aufgaben | 372 |
-| Offene Aufgaben | 518 |
+| Offene Aufgaben | 528 |

@@ -23,13 +23,13 @@ Contados a partir da árvore de código-fonte. Os números de testes contam test
 | Fato | Valor |
 |---|---|
 | Versão do serviço | 0.6.0 |
-| Versão do módulo de correspondência | 0.11.0 |
+| Versão do módulo de correspondência | 0.12.0 |
 | Versão da interface do usuário | 0.6.0 |
 | Migrações do banco de dados | 63 |
 | Registros de rotas | 174 |
-| Testes do serviço | 1424, mais 384 que precisam de um banco de dados |
-| Testes do módulo de correspondência | 160 |
+| Testes do serviço | 1430, mais 387 que precisam de um banco de dados |
+| Testes do módulo de correspondência | 167 |
 | Testes unitários da interface do usuário | 711 |
 | Testes de ponta a ponta da interface do usuário | 227 |
 | Tarefas concluídas | 372 |
-| Tarefas abertas | 518 |
+| Tarefas abertas | 528 |

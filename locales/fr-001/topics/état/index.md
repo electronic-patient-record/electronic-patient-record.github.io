@@ -23,13 +23,13 @@ Comptés à partir de l’arborescence des sources. Les chiffres de tests compte
 | Fait | Valeur |
 |---|---|
 | Version du service | 0.6.0 |
-| Version du module de rapprochement | 0.11.0 |
+| Version du module de rapprochement | 0.12.0 |
 | Version de l’interface utilisateur | 0.6.0 |
 | Migrations de base de données | 63 |
 | Déclarations de routes | 174 |
-| Tests du service | 1424, plus 384 qui nécessitent une base de données |
-| Tests du module de rapprochement | 160 |
+| Tests du service | 1430, plus 387 qui nécessitent une base de données |
+| Tests du module de rapprochement | 167 |
 | Tests unitaires de l’interface utilisateur | 711 |
 | Tests de bout en bout de l’interface utilisateur | 227 |
 | Tâches terminées | 372 |
-| Tâches ouvertes | 518 |
+| Tâches ouvertes | 528 |

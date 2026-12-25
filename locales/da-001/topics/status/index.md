@@ -22,14 +22,14 @@ Talt fra kildetræet. Testtallene tæller skrevne tests, ikke tests, der består
 
 | Oplysning | Værdi |
 |---|---|
-| Tjenestens version | 0.6.0 |
+| Tjenestens version | 0.7.0 |
 | Matcherens version | 0.12.0 |
-| Brugergrænsefladens version | 0.6.0 |
+| Brugergrænsefladens version | 0.7.0 |
 | Databasemigreringer | 63 |
 | Routeregistreringer | 174 |
-| Tjenestetests | 1430 og desuden 387, der kræver en database |
+| Tjenestetests | 1435 og desuden 391, der kræver en database |
 | Matchertests | 167 |
-| Enhedstests af brugergrænsefladen | 711 |
+| Enhedstests af brugergrænsefladen | 714 |
 | End-to-end-tests af brugergrænsefladen | 227 |
-| Opgaver udført | 372 |
+| Opgaver udført | 373 |
 | Opgaver åbne | 528 |

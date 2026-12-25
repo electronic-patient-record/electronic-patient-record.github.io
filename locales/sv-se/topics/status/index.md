@@ -22,14 +22,14 @@ Räknat från källträdet. Testsiffrorna räknar skrivna tester, inte tester so
 
 | Uppgift | Värde |
 |---|---|
-| Tjänstens version | 0.6.0 |
+| Tjänstens version | 0.7.0 |
 | Matcharens version | 0.12.0 |
-| Användargränssnittets version | 0.6.0 |
+| Användargränssnittets version | 0.7.0 |
 | Databasmigreringar | 63 |
 | Routeregistreringar | 174 |
-| Tjänstetester | 1430, plus 387 som kräver en databas |
+| Tjänstetester | 1435, plus 391 som kräver en databas |
 | Matchartester | 167 |
-| Enhetstester för användargränssnittet | 711 |
+| Enhetstester för användargränssnittet | 714 |
 | End-to-end-tester för användargränssnittet | 227 |
-| Uppgifter klara | 372 |
+| Uppgifter klara | 373 |
 | Uppgifter öppna | 528 |

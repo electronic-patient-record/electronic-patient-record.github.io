@@ -22,14 +22,14 @@ Contate dall’albero dei sorgenti. Le cifre dei test contano i test scritti, no
 
 | Dato | Valore |
 |---|---|
-| Versione del servizio | 0.6.0 |
+| Versione del servizio | 0.7.0 |
 | Versione del modulo di abbinamento | 0.12.0 |
-| Versione dell’interfaccia utente | 0.6.0 |
+| Versione dell’interfaccia utente | 0.7.0 |
 | Migrazioni del database | 63 |
 | Registrazioni di rotte | 174 |
-| Test del servizio | 1430, più 387 che richiedono un database |
+| Test del servizio | 1435, più 391 che richiedono un database |
 | Test del modulo di abbinamento | 167 |
-| Test unitari dell’interfaccia utente | 711 |
+| Test unitari dell’interfaccia utente | 714 |
 | Test end-to-end dell’interfaccia utente | 227 |
-| Attività completate | 372 |
+| Attività completate | 373 |
 | Attività aperte | 528 |

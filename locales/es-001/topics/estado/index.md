@@ -22,14 +22,14 @@ Contadas a partir del árbol de código fuente. Las cifras de pruebas cuentan pr
 
 | Dato | Valor |
 |---|---|
-| Versión del servicio | 0.6.0 |
+| Versión del servicio | 0.7.0 |
 | Versión del vinculador | 0.12.0 |
-| Versión de la interfaz de usuario | 0.6.0 |
+| Versión de la interfaz de usuario | 0.7.0 |
 | Migraciones de base de datos | 63 |
 | Registros de rutas | 174 |
-| Pruebas del servicio | 1430, más 387 que necesitan una base de datos |
+| Pruebas del servicio | 1435, más 391 que necesitan una base de datos |
 | Pruebas del vinculador | 167 |
-| Pruebas unitarias de la interfaz de usuario | 711 |
+| Pruebas unitarias de la interfaz de usuario | 714 |
 | Pruebas de extremo a extremo de la interfaz de usuario | 227 |
-| Tareas hechas | 372 |
+| Tareas hechas | 373 |
 | Tareas abiertas | 528 |

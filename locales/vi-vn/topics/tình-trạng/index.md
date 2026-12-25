@@ -22,14 +22,14 @@ Dự án là một bộ khung. Đã có mã cho các mục trong "Đã xây dự
 
 | Mục | Giá trị |
 |---|---|
-| Phiên bản dịch vụ | 0.6.0 |
+| Phiên bản dịch vụ | 0.7.0 |
 | Phiên bản bộ đối chiếu | 0.12.0 |
-| Phiên bản giao diện người dùng | 0.6.0 |
+| Phiên bản giao diện người dùng | 0.7.0 |
 | Di chuyển cơ sở dữ liệu | 63 |
 | Đăng ký tuyến | 174 |
-| Kiểm thử dịch vụ | 1430, cộng 387 cần cơ sở dữ liệu |
+| Kiểm thử dịch vụ | 1435, cộng 391 cần cơ sở dữ liệu |
 | Kiểm thử bộ đối chiếu | 167 |
-| Kiểm thử đơn vị giao diện người dùng | 711 |
+| Kiểm thử đơn vị giao diện người dùng | 714 |
 | Kiểm thử đầu cuối giao diện người dùng | 227 |
-| Công việc đã xong | 372 |
+| Công việc đã xong | 373 |
 | Công việc còn mở | 528 |

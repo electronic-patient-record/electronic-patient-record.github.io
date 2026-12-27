@@ -32,4 +32,4 @@ Räknat från källträdet. Testsiffrorna räknar skrivna tester, inte tester so
 | Enhetstester för användargränssnittet | 718 |
 | End-to-end-tester för användargränssnittet | 228 |
 | Uppgifter klara | 395 |
-| Uppgifter öppna | 530 |
+| Uppgifter öppna | 531 |

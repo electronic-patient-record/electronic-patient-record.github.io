@@ -32,4 +32,4 @@ Aus dem Quellbaum gezählt. Die Testzahlen zählen geschriebene Tests, nicht Tes
 | Unit-Tests der Benutzeroberfläche | 718 |
 | End-to-End-Tests der Benutzeroberfläche | 228 |
 | Erledigte Aufgaben | 395 |
-| Offene Aufgaben | 530 |
+| Offene Aufgaben | 531 |

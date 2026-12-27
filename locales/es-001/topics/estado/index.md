@@ -32,4 +32,4 @@ Contadas a partir del árbol de código fuente. Las cifras de pruebas cuentan pr
 | Pruebas unitarias de la interfaz de usuario | 718 |
 | Pruebas de extremo a extremo de la interfaz de usuario | 228 |
 | Tareas hechas | 395 |
-| Tareas abiertas | 530 |
+| Tareas abiertas | 531 |

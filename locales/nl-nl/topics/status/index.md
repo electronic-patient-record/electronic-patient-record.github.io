@@ -32,4 +32,4 @@ Geteld in de broncodeboom. Testcijfers tellen geschreven tests, niet tests die i
 | Unittests van de gebruikersinterface | 718 |
 | End-to-endtests van de gebruikersinterface | 228 |
 | Afgeronde taken | 395 |
-| Openstaande taken | 530 |
+| Openstaande taken | 531 |

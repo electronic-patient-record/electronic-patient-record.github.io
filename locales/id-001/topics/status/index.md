@@ -32,4 +32,4 @@ Dihitung dari pohon kode sumber. Angka pengujian menghitung pengujian yang ditul
 | Pengujian unit antarmuka pengguna | 718 |
 | Pengujian end-to-end antarmuka pengguna | 228 |
 | Tugas selesai | 395 |
-| Tugas terbuka | 530 |
+| Tugas terbuka | 531 |

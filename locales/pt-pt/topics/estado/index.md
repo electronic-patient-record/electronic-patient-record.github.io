@@ -32,4 +32,4 @@ Contados a partir da árvore de código-fonte. Os números de testes contam test
 | Testes unitários da interface do utilizador | 718 |
 | Testes de ponta a ponta da interface do utilizador | 228 |
 | Tarefas concluídas | 395 |
-| Tarefas abertas | 530 |
+| Tarefas abertas | 531 |

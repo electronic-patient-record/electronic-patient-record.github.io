@@ -32,4 +32,4 @@ Zimehesabiwa kutoka mti wa msimbo chanzo. Takwimu za majaribio zinahesabu majari
 | Majaribio ya kipimo cha kiolesura cha mtumiaji | 718 |
 | Majaribio ya mwanzo hadi mwisho ya kiolesura cha mtumiaji | 228 |
 | Kazi zilizokamilika | 395 |
-| Kazi zilizo wazi | 530 |
+| Kazi zilizo wazi | 531 |

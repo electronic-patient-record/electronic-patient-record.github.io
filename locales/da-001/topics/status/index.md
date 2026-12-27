@@ -32,4 +32,4 @@ Talt fra kildetræet. Testtallene tæller skrevne tests, ikke tests, der består
 | Enhedstests af brugergrænsefladen | 718 |
 | End-to-end-tests af brugergrænsefladen | 228 |
 | Opgaver udført | 395 |
-| Opgaver åbne | 530 |
+| Opgaver åbne | 531 |

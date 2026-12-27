@@ -32,4 +32,4 @@ Counted from the source tree. Test figures count tests written, not tests passin
 | User interface unit tests | 718 |
 | User interface end-to-end tests | 228 |
 | Tasks done | 395 |
-| Tasks open | 530 |
+| Tasks open | 531 |

@@ -32,4 +32,4 @@ Comptés à partir de l’arborescence des sources. Les chiffres de tests compte
 | Tests unitaires de l’interface utilisateur | 718 |
 | Tests de bout en bout de l’interface utilisateur | 228 |
 | Tâches terminées | 395 |
-| Tâches ouvertes | 530 |
+| Tâches ouvertes | 531 |

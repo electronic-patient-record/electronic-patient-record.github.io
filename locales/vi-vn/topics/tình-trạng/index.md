@@ -32,4 +32,4 @@ Dự án là một bộ khung. Đã có mã cho các mục trong "Đã xây dự
 | Kiểm thử đơn vị giao diện người dùng | 718 |
 | Kiểm thử đầu cuối giao diện người dùng | 228 |
 | Công việc đã xong | 395 |
-| Công việc còn mở | 530 |
+| Công việc còn mở | 531 |

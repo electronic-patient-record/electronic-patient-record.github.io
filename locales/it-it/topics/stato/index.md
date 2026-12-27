@@ -32,4 +32,4 @@ Contate dall’albero dei sorgenti. Le cifre dei test contano i test scritti, no
 | Test unitari dell’interfaccia utente | 718 |
 | Test end-to-end dell’interfaccia utente | 228 |
 | Attività completate | 395 |
-| Attività aperte | 530 |
+| Attività aperte | 531 |

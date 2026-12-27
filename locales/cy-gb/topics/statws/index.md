@@ -32,4 +32,4 @@ Wedi’u cyfrif o’r cod ffynhonnell. Mae ffigurau profion yn cyfrif profion a 
 | Profion uned y rhyngwyneb | 718 |
 | Profion pen-i-ben y rhyngwyneb | 228 |
 | Tasgau wedi’u gwneud | 395 |
-| Tasgau ar agor | 530 |
+| Tasgau ar agor | 531 |

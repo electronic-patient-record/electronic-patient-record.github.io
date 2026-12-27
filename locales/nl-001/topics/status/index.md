@@ -2,7 +2,7 @@
 
 Buildstatus, beoordelingsstatus en projectcijfers.
 
-Een momentopname van 25 december 2026. De actuele versie is de gegenereerde [implementatiestatus](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md), en het [wijzigingslogboek](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) vermeldt wat elke wijziging niet heeft gedaan of geverifieerd.
+Een momentopname van 27 december 2026. De actuele versie is de gegenereerde [implementatiestatus](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md), en het [wijzigingslogboek](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) vermeldt wat elke wijziging niet heeft gedaan of geverifieerd.
 
 ## Samenvatting
 
@@ -22,14 +22,14 @@ Geteld in de broncodeboom. Testcijfers tellen geschreven tests, niet tests die i
 
 | Feit | Waarde |
 |---|---|
-| Versie van de service | 0.7.0 |
-| Versie van de matcher | 0.12.0 |
-| Versie van de gebruikersinterface | 0.7.0 |
-| Databasemigraties | 63 |
+| Versie van de service | 0.9.0 |
+| Versie van de matcher | 0.13.0 |
+| Versie van de gebruikersinterface | 0.9.0 |
+| Databasemigraties | 64 |
 | Routeregistraties | 174 |
-| Servicetests | 1435, plus 391 die een database nodig hebben |
-| Matchertests | 167 |
-| Unittests van de gebruikersinterface | 714 |
-| End-to-endtests van de gebruikersinterface | 227 |
-| Afgeronde taken | 373 |
-| Openstaande taken | 528 |
+| Servicetests | 1443, plus 394 die een database nodig hebben |
+| Matchertests | 168 |
+| Unittests van de gebruikersinterface | 718 |
+| End-to-endtests van de gebruikersinterface | 228 |
+| Afgeronde taken | 395 |
+| Openstaande taken | 530 |

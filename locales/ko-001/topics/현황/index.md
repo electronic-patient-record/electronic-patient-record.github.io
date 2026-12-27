@@ -2,7 +2,7 @@
 
 빌드 현황, 검토 현황, 프로젝트 수치.
 
-2026년 12월 25일 시점의 스냅샷입니다. 최신 버전은 생성되는 [구현 현황](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md)이며, [변경 이력](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md)에는 각 변경이 하지 않았거나 검증하지 않은 내용이 적혀 있습니다.
+2026년 12월 27일 시점의 스냅샷입니다. 최신 버전은 생성되는 [구현 현황](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md)이며, [변경 이력](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md)에는 각 변경이 하지 않았거나 검증하지 않은 내용이 적혀 있습니다.
 
 ## 요약
 
@@ -22,14 +22,14 @@
 
 | 항목 | 값 |
 |---|---|
-| 서비스 버전 | 0.7.0 |
-| 매처 버전 | 0.12.0 |
-| 사용자 인터페이스 버전 | 0.7.0 |
-| 데이터베이스 마이그레이션 | 63 |
+| 서비스 버전 | 0.9.0 |
+| 매처 버전 | 0.13.0 |
+| 사용자 인터페이스 버전 | 0.9.0 |
+| 데이터베이스 마이그레이션 | 64 |
 | 경로 등록 | 174 |
-| 서비스 테스트 | 1435, 그 외 데이터베이스가 필요한 것 391 |
-| 매처 테스트 | 167 |
-| 사용자 인터페이스 단위 테스트 | 714 |
-| 사용자 인터페이스 종단 간 테스트 | 227 |
-| 완료된 작업 | 373 |
-| 열린 작업 | 528 |
+| 서비스 테스트 | 1443, 그 외 데이터베이스가 필요한 것 394 |
+| 매처 테스트 | 168 |
+| 사용자 인터페이스 단위 테스트 | 718 |
+| 사용자 인터페이스 종단 간 테스트 | 228 |
+| 완료된 작업 | 395 |
+| 열린 작업 | 530 |

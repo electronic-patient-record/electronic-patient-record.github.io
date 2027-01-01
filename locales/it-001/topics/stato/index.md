@@ -2,7 +2,7 @@
 
 Stato della compilazione, stato delle revisioni e cifre del progetto.
 
-Un’istantanea del 27 dicembre 2026. La versione aggiornata è lo [stato di implementazione](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) generato, e il [registro delle modifiche](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) indica ciò che ogni modifica non ha fatto o verificato.
+Un’istantanea del 1º gennaio 2027. La versione aggiornata è lo [stato di implementazione](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) generato, e il [registro delle modifiche](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) indica ciò che ogni modifica non ha fatto o verificato.
 
 ## Riepilogo
 
@@ -22,14 +22,14 @@ Contate dall’albero dei sorgenti. Le cifre dei test contano i test scritti, no
 
 | Dato | Valore |
 |---|---|
-| Versione del servizio | 0.9.0 |
-| Versione del modulo di abbinamento | 0.13.0 |
-| Versione dell’interfaccia utente | 0.9.0 |
-| Migrazioni del database | 64 |
+| Versione del servizio | 0.10.0 |
+| Versione del modulo di abbinamento | 0.14.0 |
+| Versione dell’interfaccia utente | 0.10.0 |
+| Migrazioni del database | 66 |
 | Registrazioni di rotte | 174 |
-| Test del servizio | 1443, più 394 che richiedono un database |
-| Test del modulo di abbinamento | 168 |
-| Test unitari dell’interfaccia utente | 718 |
-| Test end-to-end dell’interfaccia utente | 228 |
-| Attività completate | 395 |
-| Attività aperte | 531 |
+| Test del servizio | 1086, più 407 che richiedono un database |
+| Test del modulo di abbinamento | 170 |
+| Test unitari dell’interfaccia utente | 882 |
+| Test end-to-end dell’interfaccia utente | 234 |
+| Attività completate | 468 |
+| Attività aperte | 528 |

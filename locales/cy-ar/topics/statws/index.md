@@ -2,7 +2,7 @@
 
 Statws adeiladu, statws adolygu a ffigurau’r prosiect.
 
-Ciplun o 27 Rhagfyr 2026. Y fersiwn fyw yw’r [statws gweithredu](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) a gynhyrchir, ac mae’r [log newidiadau](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) yn dweud beth na wnaeth neu na wiriodd pob newid.
+Ciplun o 1 Ionawr 2027. Y fersiwn fyw yw’r [statws gweithredu](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) a gynhyrchir, ac mae’r [log newidiadau](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) yn dweud beth na wnaeth neu na wiriodd pob newid.
 
 ## Crynodeb
 
@@ -22,14 +22,14 @@ Wedi’u cyfrif o’r cod ffynhonnell. Mae ffigurau profion yn cyfrif profion a 
 
 | Ffaith | Gwerth |
 |---|---|
-| Fersiwn y gwasanaeth | 0.9.0 |
-| Fersiwn y parwr | 0.13.0 |
-| Fersiwn y rhyngwyneb | 0.9.0 |
-| Mudiadau cronfa ddata | 64 |
+| Fersiwn y gwasanaeth | 0.10.0 |
+| Fersiwn y parwr | 0.14.0 |
+| Fersiwn y rhyngwyneb | 0.10.0 |
+| Mudiadau cronfa ddata | 66 |
 | Cofrestriadau llwybr | 174 |
-| Profion y gwasanaeth | 1443, a 394 arall sydd angen cronfa ddata |
-| Profion y parwr | 168 |
-| Profion uned y rhyngwyneb | 718 |
-| Profion pen-i-ben y rhyngwyneb | 228 |
-| Tasgau wedi’u gwneud | 395 |
-| Tasgau ar agor | 531 |
+| Profion y gwasanaeth | 1086, a 407 arall sydd angen cronfa ddata |
+| Profion y parwr | 170 |
+| Profion uned y rhyngwyneb | 882 |
+| Profion pen-i-ben y rhyngwyneb | 234 |
+| Tasgau wedi’u gwneud | 468 |
+| Tasgau ar agor | 528 |

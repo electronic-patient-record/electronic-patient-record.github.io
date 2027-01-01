@@ -2,7 +2,7 @@
 
 Byggstatus, granskningsstatus och projektsiffror.
 
-En ögonblicksbild från 27 december 2026. Den aktuella versionen är den genererade [implementeringsstatusen](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md), och [ändringsloggen](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) anger vad varje ändring inte gjorde eller verifierade.
+En ögonblicksbild från 1 januari 2027. Den aktuella versionen är den genererade [implementeringsstatusen](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md), och [ändringsloggen](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) anger vad varje ändring inte gjorde eller verifierade.
 
 ## Sammanfattning
 
@@ -22,14 +22,14 @@ Räknat från källträdet. Testsiffrorna räknar skrivna tester, inte tester so
 
 | Uppgift | Värde |
 |---|---|
-| Tjänstens version | 0.9.0 |
-| Matcharens version | 0.13.0 |
-| Användargränssnittets version | 0.9.0 |
-| Databasmigreringar | 64 |
+| Tjänstens version | 0.10.0 |
+| Matcharens version | 0.14.0 |
+| Användargränssnittets version | 0.10.0 |
+| Databasmigreringar | 66 |
 | Routeregistreringar | 174 |
-| Tjänstetester | 1443, plus 394 som kräver en databas |
-| Matchartester | 168 |
-| Enhetstester för användargränssnittet | 718 |
-| End-to-end-tester för användargränssnittet | 228 |
-| Uppgifter klara | 395 |
-| Uppgifter öppna | 531 |
+| Tjänstetester | 1086, plus 407 som kräver en databas |
+| Matchartester | 170 |
+| Enhetstester för användargränssnittet | 882 |
+| End-to-end-tester för användargränssnittet | 234 |
+| Uppgifter klara | 468 |
+| Uppgifter öppna | 528 |

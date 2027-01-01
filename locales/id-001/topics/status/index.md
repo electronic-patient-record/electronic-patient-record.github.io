@@ -2,7 +2,7 @@
 
 Status build, status tinjauan, dan angka proyek.
 
-Cuplikan pada 27 Desember 2026. Versi terbarunya adalah [status implementasi](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) yang dihasilkan, dan [log perubahan](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) menyatakan apa yang tidak dilakukan atau tidak diverifikasi oleh setiap perubahan.
+Cuplikan pada 1 Januari 2027. Versi terbarunya adalah [status implementasi](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/spec/14-implementation-status.md) yang dihasilkan, dan [log perubahan](https://github.com/electronic-patient-record/electronic-patient-record/blob/main/CHANGELOG.md) menyatakan apa yang tidak dilakukan atau tidak diverifikasi oleh setiap perubahan.
 
 ## Ringkasan
 
@@ -22,14 +22,14 @@ Dihitung dari pohon kode sumber. Angka pengujian menghitung pengujian yang ditul
 
 | Fakta | Nilai |
 |---|---|
-| Versi layanan | 0.9.0 |
-| Versi pencocok | 0.13.0 |
-| Versi antarmuka pengguna | 0.9.0 |
-| Migrasi basis data | 64 |
+| Versi layanan | 0.10.0 |
+| Versi pencocok | 0.14.0 |
+| Versi antarmuka pengguna | 0.10.0 |
+| Migrasi basis data | 66 |
 | Pendaftaran rute | 174 |
-| Pengujian layanan | 1443, ditambah 394 yang memerlukan basis data |
-| Pengujian pencocok | 168 |
-| Pengujian unit antarmuka pengguna | 718 |
-| Pengujian end-to-end antarmuka pengguna | 228 |
-| Tugas selesai | 395 |
-| Tugas terbuka | 531 |
+| Pengujian layanan | 1086, ditambah 407 yang memerlukan basis data |
+| Pengujian pencocok | 170 |
+| Pengujian unit antarmuka pengguna | 882 |
+| Pengujian end-to-end antarmuka pengguna | 234 |
+| Tugas selesai | 468 |
+| Tugas terbuka | 528 |
